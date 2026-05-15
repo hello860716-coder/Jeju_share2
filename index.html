@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>🍊 濟州島 5天4夜 完全行程</title>
+<style>
+:root{
+  --mandarin:#E8621A;--sea:#1A9AB0;--sea-dark:#0d6e80;--jade:#2A9D70;
+  --cream:#FDFBF7;--sand:#F5EFE4;--stone:#6B5E52;--dark:#1C2526;
+  --ok:#2A9D70;--warn:#D4891A;--risk:#C0392B;
+  --ok-bg:#EBF7F2;--warn-bg:#FDF6E3;--risk-bg:#FDEAEA;
+  --r:14px;--sh:0 2px 18px rgba(0,0,0,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--dark);font-family:'Noto Sans TC',system-ui,sans-serif;font-size:14px;line-height:1.75}
+
+/* ─── HEADER ─── */
+.hdr{background:linear-gradient(180deg,#5ab0d8 0%,#3a96cc 50%,#1a7ab8 100%);color:#fff;padding:22px 16px 0;position:sticky;top:0;z-index:200;box-shadow:0 3px 16px rgba(0,0,0,.35)}
+.hdr-inner{max-width:900px;margin:0 auto}
+.hdr-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;gap:10px}
+.hdr-title{font-size:20px;font-weight:800;letter-spacing:.5px;text-shadow:0 1px 4px rgba(0,0,0,.3);display:flex;align-items:center;gap:8px}
+.hdr-sub{font-size:11px;color:rgba(255,255,255,.95);text-shadow:0 1px 3px rgba(0,0,0,.2);margin-top:3px}
+.badge-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.badge{background:rgba(0,30,80,.25);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:3px 10px;font-size:10px}
+.nav{display:flex;overflow-x:auto;scrollbar-width:none;gap:0;border-top:1px solid rgba(255,255,255,.12);margin-top:4px}
+.nav::-webkit-scrollbar{display:none}
+.nt{flex-shrink:0;padding:11px 15px;font-size:12px;color:rgba(255,255,255,.95);text-shadow:0 1px 3px rgba(0,0,0,.2);cursor:pointer;border-bottom:3px solid transparent;transition:.2s;white-space:nowrap;font-weight:500}
+.nt:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nt.active{color:#fff;border-bottom-color:rgba(255,255,255,.9);font-weight:700}
+
+/* ─── PAGE ─── */
+.pg{display:none;max-width:900px;margin:0 auto;padding:22px 14px 90px}
+.pg.on{display:block}
+
+/* ─── OVERVIEW ─── */
+.hero-banner{background:linear-gradient(to bottom,#b0c8d8 0%,#d4a07a 45%,#e8821a 65%,#f5a623 80%,#fde68a 100%);color:#fff !important;border-radius:var(--r);padding:26px 22px;margin-bottom:18px;position:relative;overflow:hidden}
+.hero-banner::after{content:'🍊';position:absolute;right:20px;bottom:-10px;font-size:80px;opacity:.12}
+.hero-banner h1{font-size:21px;font-weight:800;margin-bottom:6px}
+.hero-banner p{font-size:12px;opacity:.85;line-height:1.7}
+.hero-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.hp{background:rgba(255,255,255,.25);border-radius:20px;padding:3px 11px;font-size:11px;color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(4px)}
+.score-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+@media(max-width:480px){.score-grid{grid-template-columns:repeat(2,1fr)}}
+
+
+.flight-card{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.ap{font-size:26px;font-weight:800;font-family:monospace;letter-spacing:1px}
+.fi{font-size:11px;color:var(--stone);margin-top:2px}
+.arr{text-align:center;color:var(--mandarin)}.arr-ico{font-size:22px}.arr-txt{font-size:10px;color:var(--stone)}
+.fr{text-align:right}
+.htl-tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);margin-bottom:20px}
+.htl-tbl th{background:var(--dark);color:#fff;padding:9px 12px;font-size:11px;text-align:left;font-weight:600}
+.htl-tbl td{padding:9px 12px;font-size:11px;border-bottom:1px solid #f0eae0;vertical-align:top}
+.htl-tbl tr:last-child td{border-bottom:none}
+.htl-tbl tr:nth-child(even) td{background:var(--sand)}
+.alrt{border-radius:var(--r);padding:14px 16px;margin-bottom:12px;border-left:4px solid;display:flex;gap:12px}
+.alrt-ico{font-size:20px;flex-shrink:0}.alrt h4{font-size:12px;font-weight:700;margin-bottom:4px}
+.alrt p,.alrt li{font-size:12px;line-height:1.65}.alrt ul{padding-left:16px}
+.alrt.ok{background:var(--ok-bg);border-color:var(--ok)}.alrt.ok h4{color:var(--ok)}
+.alrt.warn{background:var(--warn-bg);border-color:var(--warn)}.alrt.warn h4{color:var(--warn)}
+.alrt.risk{background:var(--risk-bg);border-color:var(--risk)}.alrt.risk h4{color:var(--risk)}
+
+/* ─── DAY TABS ─── */
+.day-nav{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;margin-bottom:16px;scrollbar-width:none}
+.day-nav::-webkit-scrollbar{display:none}
+.db{flex-shrink:0;background:#fff;border:2px solid #e5ddd3;border-radius:12px;padding:8px 14px;cursor:pointer;transition:.25s;text-align:center;min-width:74px}
+.db .dn{font-weight:700;color:var(--sea-dark);font-size:13px}
+.db .dd{font-size:10px;color:var(--stone)}
+.db.on{background:var(--sea-dark);border-color:var(--sea-dark)}
+.db.on .dn,.db.on .dd{color:#fff}
+.dp{display:none}.dp.on{display:block}
+.day-hero{border-radius:var(--r);padding:16px 18px;margin-bottom:14px;color:#fff}
+.day-hero h2{font-size:17px;font-weight:800}
+.day-hero p{font-size:12px;opacity:.88;margin-top:4px}
+.day-hero .acc{font-size:11px;opacity:.75;margin-top:5px;background:rgba(255,255,255,.15);display:inline-block;padding:2px 10px;border-radius:20px}
+
+/* ─── TIMELINE ─── */
+.tl{position:relative;padding-left:30px}
+.tl::before{content:'';position:absolute;left:10px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--sea),var(--jade))}
+.tli{position:relative;margin-bottom:16px}
+.dot{position:absolute;left:-24px;top:14px;width:14px;height:14px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 0 0 2px var(--sea);background:var(--sea)}
+.dot.or{background:var(--mandarin);box-shadow:0 0 0 2px var(--mandarin)}
+.dot.gr{background:#aaa;box-shadow:0 0 0 2px #aaa}
+.dot.re{background:var(--risk);box-shadow:0 0 0 2px var(--risk)}
+.card{background:#fff;border-radius:var(--r);padding:14px 16px;box-shadow:var(--sh)}
+.ct{font-size:10px;font-weight:700;color:var(--mandarin);margin-bottom:4px;letter-spacing:.3px}
+.cn{font-size:14px;font-weight:700;margin-bottom:5px}
+.cb{font-size:12px;color:#555;line-height:1.68}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tg{display:inline-block;padding:2px 9px;border-radius:10px;font-size:10px;font-weight:600}
+.tg.ok{background:var(--ok-bg);color:var(--ok)}.tg.warn{background:var(--warn-bg);color:var(--warn)}
+.tg.risk{background:var(--risk-bg);color:var(--risk)}.tg.inf{background:#e3f4f8;color:var(--sea-dark)}.tg.gr{background:#f0f0f0;color:#666}
+.tip{background:var(--sand);border-radius:8px;padding:8px 11px;margin-top:9px;font-size:11px;color:var(--stone);border-left:3px solid var(--mandarin);line-height:1.6}
+.hours{background:#e3f4f8;border-radius:6px;padding:4px 9px;margin-top:6px;font-size:11px;color:var(--sea-dark);display:inline-flex;align-items:center;gap:4px}
+a.mapb{display:inline-flex;align-items:center;gap:4px;background:#03C75A;color:#fff;border-radius:6px;padding:3px 9px;font-size:11px;text-decoration:none;margin-top:7px;margin-right:5px}
+a.mapb:hover{background:#02a44c}
+
+/* ─── WEATHER ─── */
+.wx-grid{display:grid;gap:10px;margin-bottom:14px}
+.wx{background:#fff;border-radius:var(--r);padding:14px 16px;box-shadow:var(--sh);display:flex;gap:12px}
+.wx-ic{font-size:32px;flex-shrink:0}
+.wx-nm{font-size:13px;font-weight:700;margin-bottom:2px}
+.wx-temp{font-size:22px;font-weight:800;color:var(--mandarin)}
+.wx-d{font-size:11px;color:var(--stone);margin-top:2px}
+.wx-tip{font-size:11px;margin-top:6px;color:#555;line-height:1.6}
+a.wxl{display:inline-block;margin-top:6px;font-size:11px;color:var(--sea-dark);text-decoration:none}
+
+/* ─── PACKING ─── */
+.pack-prog-lbl{font-size:11px;color:var(--stone);text-align:right;margin-bottom:4px}
+.pack-bar{height:6px;background:#ede7dc;border-radius:3px;overflow:hidden;margin-bottom:16px}
+.pack-fill{height:100%;background:linear-gradient(90deg,var(--sea),var(--jade));border-radius:3px;transition:.5s}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:480px){.pgrid{grid-template-columns:1fr}}
+.pcat{background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--sh)}
+.pcat h4{font-size:12px;font-weight:700;margin-bottom:10px;color:var(--dark)}
+.pi{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:1px solid #f4ede3}
+.pi:last-child{border-bottom:none}
+.pi input[type=checkbox]{width:15px;height:15px;accent-color:var(--sea-dark);cursor:pointer;flex-shrink:0;margin-top:2px}
+.pi label{font-size:11px;cursor:pointer;flex:1;line-height:1.55}
+.pi label.done{text-decoration:line-through;color:#c0b8b0}
+/* TODO items */
+.todo-item{border-left:3px solid var(--warn);background:var(--warn-bg);border-radius:0 8px 8px 0;padding:7px 10px;margin-bottom:6px;display:flex;align-items:flex-start;gap:7px}
+.todo-item input[type=checkbox]{width:15px;height:15px;accent-color:var(--warn);cursor:pointer;flex-shrink:0;margin-top:2px}
+.todo-item label{font-size:11px;cursor:pointer;flex:1;line-height:1.55;color:#5c4a10}
+.todo-item label.done{text-decoration:line-through;color:#c0aa80}
+
+/* ─── SHOPPING ─── */
+.shop-tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px;scrollbar-width:none}
+.shop-tabs::-webkit-scrollbar{display:none}
+.sht{flex-shrink:0;padding:6px 16px;background:#fff;border:2px solid #e5ddd3;border-radius:20px;font-size:12px;cursor:pointer;transition:.2s;font-weight:500}
+.sht.on{background:var(--mandarin);border-color:var(--mandarin);color:#fff}
+.ss{display:none}.ss.on{display:block}
+.shi{background:#fff;border-radius:var(--r);padding:12px 14px;box-shadow:var(--sh);margin-bottom:8px;display:flex;gap:10px;align-items:flex-start}
+.shi-ic{font-size:22px;flex-shrink:0;margin-top:1px}
+.shi-nm{font-size:13px;font-weight:700;margin-bottom:2px}
+.shi-d{font-size:11px;color:var(--stone);line-height:1.55}
+.shi-loc{font-size:11px;color:var(--sea-dark);margin-top:4px;font-weight:500}
+.shi-hrs{font-size:10px;color:var(--ok);background:var(--ok-bg);display:inline-block;padding:1px 7px;border-radius:8px;margin-top:3px}
+
+/* ─── MAP ─── */
+.map-cont{background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--sh);margin-bottom:14px}
+.map-cont h3{font-size:14px;font-weight:700;margin-bottom:10px}
+.map-svg{width:100%;border-radius:8px;overflow:hidden}
+.map-leg{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ml{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--stone)}
+.ml-dot{width:10px;height:10px;border-radius:50%}
+.spot-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+@media(max-width:480px){.spot-grid{grid-template-columns:1fr}}
+.spot{background:#fff;border-radius:10px;padding:10px 12px;box-shadow:var(--sh);display:flex;gap:8px;align-items:flex-start}
+.spot-ic{font-size:20px;flex-shrink:0}
+.spot-nm{font-size:12px;font-weight:700}
+.spot-day{font-size:10px;color:var(--mandarin);font-weight:600}
+.spot-hrs{font-size:10px;color:var(--sea-dark);margin-top:2px}
+
+/* ─── SECTION TITLE ─── */
+.stit{font-size:15px;font-weight:800;margin:22px 0 10px;display:flex;align-items:center;gap:7px;color:var(--dark)}
+.stit::after{content:'';flex:1;height:2px;background:linear-gradient(90deg,var(--sea) 0%,transparent 100%);border-radius:2px;margin-left:6px}
+
+/* ══ FULL VERSION EXTRA CSS ══ */
+.ac-tabs{display:flex;gap:7px;margin-bottom:14px}
+.ac-tab{flex:1;padding:8px;background:#fff;border:2px solid #e5ddd3;border-radius:10px;font-size:12px;cursor:pointer;text-align:center;transition:.2s;font-weight:500}
+.ac-tab.on{background:var(--sea-dark);border-color:var(--sea-dark);color:#fff}
+.sum-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.sum-c{background:#fff;border-radius:var(--r);padding:11px;text-align:center;box-shadow:var(--sh)}
+.sum-v{font-size:18px;font-weight:800;color:var(--mandarin)}.sum-l{font-size:10px;color:var(--stone)}
+.fbox{background:#fff;border-radius:var(--r);padding:13px;box-shadow:var(--sh);margin-bottom:12px}
+.fbox h4{font-size:12px;font-weight:700;margin-bottom:9px}
+.frow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.frow input,.frow select{flex:1;min-width:80px;padding:7px 9px;border:1px solid #ddd;border-radius:8px;font-size:12px}
+.frow button{background:var(--mandarin);color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;cursor:pointer;white-space:nowrap}
+.lbox{background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;margin-bottom:14px}
+.lhdr{background:var(--dark);color:#fff;padding:8px 13px;font-size:11px;display:flex;justify-content:space-between;align-items:center}
+.lhdr button{background:rgba(255,255,255,.2);border:none;color:#fff;padding:2px 8px;border-radius:4px;font-size:10px;cursor:pointer}
+.lit{display:flex;align-items:center;padding:9px 13px;border-bottom:1px solid #f2ebe0;gap:8px}
+.lit:last-child{border-bottom:none}
+.lit-d{flex:1;font-size:12px}.lit-m{font-size:10px;color:var(--stone)}
+.lit-a{font-weight:700;color:var(--mandarin);font-size:13px;white-space:nowrap;text-align:right}
+.lit-x{background:none;border:none;color:#ccc;cursor:pointer;font-size:14px;flex-shrink:0}
+.lit-x:hover{color:var(--risk)}
+.empty2{padding:22px;text-align:center;color:#bbb;font-size:12px}
+.ex-big{font-size:26px;font-weight:800;color:var(--mandarin);text-align:center;margin:10px 0}
+.ex-r2{display:flex;gap:8px;align-items:center;margin-bottom:9px}
+.ex-r2 input{flex:1;padding:9px;border:1px solid #ddd;border-radius:8px;font-size:15px}
+.ex-r2 label{font-size:12px;color:var(--stone);white-space:nowrap}
+.ex-res{background:var(--sand);border-radius:8px;padding:9px;text-align:center;font-size:17px;font-weight:700;color:var(--sea-dark)}
+.rin{width:72px;padding:5px 7px;border:1px solid #ddd;border-radius:6px;font-size:13px;text-align:center}
+.refs{display:flex;gap:10px;margin-top:7px;flex-wrap:wrap}
+a.refl{font-size:11px;color:var(--sea-dark);text-decoration:none}
+.bi{background:#fff;border-radius:var(--r);padding:11px 13px;box-shadow:var(--sh);margin-bottom:8px;display:flex;align-items:center;gap:9px}
+.bi input[type=checkbox]{width:15px;height:15px;accent-color:var(--mandarin);flex-shrink:0}
+.bi-b{flex:1}.bi-n{font-size:12px;font-weight:600}
+.bi.done .bi-n{text-decoration:line-through;color:#bbb}
+.bi-m{font-size:10px;color:var(--stone)}
+.ccard{background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--sh);margin-bottom:12px}
+.ccard h4{font-size:12px;font-weight:700;margin-bottom:9px}
+.crow{display:flex;gap:7px;margin-bottom:7px}
+.crow input{flex:1;padding:7px 9px;border:1px solid #ddd;border-radius:8px;font-size:12px;font-family:monospace}
+.crow button{background:var(--sea-dark);color:#fff;border:none;border-radius:8px;padding:7px 12px;font-size:12px;cursor:pointer}
+.cst{font-size:11px;color:var(--stone);margin-top:5px}
+.cst.ok{color:var(--ok)}.cst.err{color:var(--risk)}
+/* 4-person color tabs */
+.p-tab-A{border-color:#1A9AB0!important;color:#1A9AB0}
+.p-tab-A.on{background:#1A9AB0!important;border-color:#1A9AB0!important;color:#fff!important}
+.p-tab-B{border-color:#E8621A!important;color:#E8621A}
+.p-tab-B.on{background:#E8621A!important;border-color:#E8621A!important;color:#fff!important}
+.p-tab-C{border-color:#2A9D70!important;color:#2A9D70}
+.p-tab-C.on{background:#2A9D70!important;border-color:#2A9D70!important;color:#fff!important}
+.p-tab-D{border-color:#8B5CF6!important;color:#8B5CF6}
+.p-tab-D.on{background:#8B5CF6!important;border-color:#8B5CF6!important;color:#fff!important}
+.p-tab-all{border-color:#555!important;color:#555}
+.p-tab-all.on{background:#555!important;border-color:#555!important;color:#fff!important}
+.acct-person{display:none}
+.acct-person.on{display:block}
+
+.map-day-btn{padding:6px 12px;border:2px solid #e5ddd3;border-radius:20px;background:#fff;font-size:11px;cursor:pointer;transition:.2s;font-weight:500;white-space:nowrap}
+.map-day-btn:hover{border-color:var(--sea-dark);color:var(--sea-dark)}
+.map-day-btn.active{background:var(--sea-dark);border-color:var(--sea-dark);color:#fff}
+.map-frame-wrap{border-radius:10px;overflow:hidden;box-shadow:var(--sh)}
+
+.map-day-btn{padding:6px 13px;border:2px solid #e5ddd3;border-radius:20px;background:#fff;font-size:11px;cursor:pointer;transition:.2s;font-weight:500;white-space:nowrap}
+.map-day-btn:hover{border-color:var(--sea-dark);color:var(--sea-dark)}
+.map-day-btn.on{background:var(--sea-dark);border-color:var(--sea-dark);color:#fff}
+.spot-marker{transition:opacity .2s}
+.spot-marker.hidden{opacity:0;pointer-events:none}
+
+/* ── 總覽 hero 增強 ── */
+.hero-banner{position:relative;overflow:hidden}
+.hero-banner::before{content:'🐚';position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.08;transform:rotate(15deg);pointer-events:none}
+.hero-banner::after{content:'';position:absolute;left:-10px;bottom:-15px;font-size:100px;opacity:.07;transform:rotate(-10deg);pointer-events:none}
+.hero-banner h1{font-size:clamp(16px,4vw,22px);font-weight:800;letter-spacing:-.3px;line-height:1.35;color:#fff;text-shadow:0 1px 8px rgba(80,0,80,.35)}
+.hp{background:rgba(10,60,100,.15);border:1px solid rgba(10,60,100,.25);color:#0d3a5a;letter-spacing:.3px}
+.hp:hover{background:rgba(255,255,255,.28)}
+
+/* ── Day hero 增強 ── */
+.day-hero{position:relative;overflow:hidden}
+.day-hero::after{position:absolute;right:12px;bottom:6px;font-size:54px;opacity:.12;pointer-events:none}
+#d0 .day-hero::after{content:'🔥'}
+#d1 .day-hero::after{content:'🏎️'}
+#d2 .day-hero::after{content:'🐄'}
+#d3 .day-hero::after{content:'🥯'}
+#d4 .day-hero::after{content:'✈️'}
+
+/* 總覽評分卡顏色 */
+
+
+
+#d0 .dot.or{background:#1a7ab8}
+#d0 .tl::before{background:linear-gradient(180deg,#1a7ab8,#0d4f8a)}
+#d1 .dot.or{background:#c41a6b}
+#d1 .tl::before{background:linear-gradient(180deg,#c41a6b,#8a1240)}
+#d2 .dot.or{background:#1a7a5a}
+#d2 .tl::before{background:linear-gradient(180deg,#1a7a5a,#0d4f38)}
+#d3 .dot.or{background:#2a4a9a}
+#d3 .tl::before{background:linear-gradient(180deg,#2a4a9a,#1a2a6a)}
+
+.hdr::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,rgba(255,255,255,.0),rgba(255,255,255,.3),rgba(255,255,255,.0));
+  pointer-events:none}
+
+.sc{background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--sh);text-align:center;border-top:3px solid #3a3a3a}
+.sc-n{font-size:26px;font-weight:800;color:#2a2a2a}
+.sc-l{font-size:10px;color:#666;margin-top:2px}
+.hero-banner .score-grid .sc-l{color:#666}
+.hero-banner *{color:#fff !important}
+.hero-banner .score-grid{margin-top:12px}
+.hero-banner .score-grid .sc{background:rgba(255,255,255,.92);border-top:3px solid #555}
+.hero-banner .score-grid .sc-n{color:#2a2a2a !important}
+.hero-banner .score-grid .sc-l{color:#555 !important}
+
+.hdr{position:relative;overflow:hidden}
+.hdr::before{content:'';position:absolute;bottom:-2px;left:0;right:0;height:28px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 28'%3E%3Cpath d='M0,14 C150,4 300,24 450,14 C600,4 750,24 900,14 C1050,4 1200,24 1200,14 L1200,28 L0,28 Z' fill='rgba(255,255,255,0.25)'/%3E%3Cpath d='M0,18 C200,8 400,26 600,18 C800,8 1000,26 1200,18 L1200,28 L0,28 Z' fill='rgba(255,255,255,0.15)'/%3E%3C/svg%3E");
+  background-size:100% 100%;pointer-events:none;z-index:1}
+.hdr::after{content:'☀️';position:absolute;right:80px;top:-4px;font-size:36px;opacity:.22;pointer-events:none;filter:blur(.5px)}
+.hdr-inner{position:relative;z-index:2}
+</style>
+</head>
+<body>
+<!-- ══ HEADER ══ -->
+<div class="hdr">
+<div class="hdr-inner">
+<div style="position:absolute;top:14px;right:14px;display:flex;gap:5px;z-index:10">
+
+
+
+</div>
+<div class="hdr-top">
+<div>
+<div class="hdr-title">🍊 濟州島 5天4夜</div>
+<div class="hdr-sub">2025年7月31日（五）— 8月4日（二）</div>
+<div class="badge-row">
+<span class="badge">✈️ 去程 LJ764 03:00</span>
+<span class="badge">✈️ 回程 IT655 10:30 CJU → 11:35 TPE</span>
+<span class="badge">🚗 全程自駕</span>
+<span class="badge">👫 2人同行</span>
+</div>
+</div>
+</div>
+<nav class="nav">
+<div class="nt active" onclick="gp('ov')">🌸 總覽</div>
+<div class="nt" onclick="gp('it')">📅 行程</div>
+<div class="nt" onclick="gp('wx')">🌤️ 天氣</div>
+<div class="nt" onclick="gp('pk')">🧳 行李</div>
+<div class="nt" onclick="gp('sh')">🛍️ 必吃買看</div>
+<div class="nt" onclick="gp('mp')">🗺️ 景點地圖</div>
+
+
+
+
+</nav>
+</div>
+</div>
+<!-- ══ OVERVIEW ══ -->
+<div class="pg on" id="pg-ov">
+<div class="hero-banner" style="position:relative;overflow:hidden;min-height:160px">
+<!-- SVG 夕陽插圖 -->
+<svg preserveaspectratio="xMidYMid slice" style="position:absolute;bottom:0;left:0;right:0;width:100%;height:100%;pointer-events:none" viewbox="0 0 400 160" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="100%" id="glowG" r="55%">
+<stop offset="0%" stop-color="#fde68a" stop-opacity=".7"></stop>
+<stop offset="45%" stop-color="#f97316" stop-opacity=".3"></stop>
+<stop offset="100%" stop-color="#b0c8d8" stop-opacity="0"></stop>
+</radialgradient>
+</defs>
+<!-- 地平線光暈 -->
+<ellipse cx="200" cy="160" fill="url(#glowG)" rx="200" ry="110"></ellipse>
+<!-- 海平線 -->
+<rect fill="rgba(245,166,35,.5)" height="2" width="400" x="0" y="126"></rect>
+<!-- 海面反光 -->
+<ellipse cx="200" cy="142" fill="#f97316" opacity=".18" rx="90" ry="7"></ellipse>
+<ellipse cx="200" cy="150" fill="#fbbf24" opacity=".15" rx="55" ry="4"></ellipse>
+<!-- 波浪 -->
+<path d="M0,133 Q50,127 100,133 Q150,139 200,133 Q250,127 300,133 Q350,139 400,133 L400,160 L0,160Z" fill="rgba(80,140,180,.3)"></path>
+<path d="M0,141 Q60,135 120,141 Q180,147 240,141 Q300,135 360,141 Q380,144 400,141 L400,160 L0,160Z" fill="rgba(60,120,160,.45)"></path>
+</svg>
+<!-- 文字內容 -->
+<div style="position:relative;z-index:2;display:flex;align-items:center;gap:16px">
+<svg height="72" style="flex-shrink:0;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))" viewbox="0 0 54 72" width="54" xmlns="http://www.w3.org/2000/svg">
+<!-- Hat -->
+<ellipse cx="27" cy="10" fill="#5a5a5a" rx="20" ry="7"></ellipse>
+<rect fill="#5a5a5a" height="10" rx="3" width="22" x="16" y="7"></rect>
+<!-- Head - volcanic rock texture -->
+<ellipse cx="27" cy="26" fill="#6a6a6a" rx="18" ry="17"></ellipse>
+<!-- Big round eyes -->
+<ellipse cx="20" cy="23" fill="#3a3a3a" rx="5.5" ry="5"></ellipse>
+<ellipse cx="34" cy="23" fill="#3a3a3a" rx="5.5" ry="5"></ellipse>
+<circle cx="20" cy="23" fill="#222" r="3"></circle>
+<circle cx="34" cy="23" fill="#222" r="3"></circle>
+<circle cx="21" cy="22" fill="rgba(255,255,255,.4)" r="1"></circle>
+<circle cx="35" cy="22" fill="rgba(255,255,255,.4)" r="1"></circle>
+<!-- Big flat nose -->
+<ellipse cx="27" cy="31" fill="#585858" rx="6" ry="4"></ellipse>
+<!-- Closed mouth slight smile -->
+<path d="M20,37 Q27,40 34,37" fill="none" stroke="#4a4a4a" stroke-linecap="round" stroke-width="2"></path>
+<!-- Ears -->
+<ellipse cx="9" cy="25" fill="#6a6a6a" rx="4" ry="5"></ellipse>
+<ellipse cx="45" cy="25" fill="#6a6a6a" rx="4" ry="5"></ellipse>
+<!-- Body -->
+<rect fill="#6a6a6a" height="26" rx="6" width="30" x="12" y="41"></rect>
+<!-- Hands on belly -->
+<path d="M12,52 Q6,49 6,54 Q6,59 12,57" fill="#6a6a6a" stroke="#555" stroke-width=".5"></path>
+<path d="M42,52 Q48,49 48,54 Q48,59 42,57" fill="#6a6a6a" stroke="#555" stroke-width=".5"></path>
+<!-- Stone texture lines -->
+<path d="M16,48 Q27,46 38,48" fill="none" opacity=".6" stroke="#585858" stroke-width=".8"></path>
+<path d="M15,54 Q27,52 39,54" fill="none" opacity=".6" stroke="#585858" stroke-width=".8"></path>
+</svg>
+<h1 style="margin:0">頂級回血 × Kitty採買 × 落火大秀</h1>
+</div>
+<p style="color:rgba(255,255,255,.9)">西北涯月 → 西南西歸浦 → 東部城山牛島 → 北部濟州市<br/>四人同遊，每天都有一個「最美時刻」等著你</p>
+<div class="hero-pills">
+<span class="hp">🌊 牛島果凍海</span>
+<span class="hp">🔥 Flowave 落火</span>
+<span class="hp">🎆 新緣橋煙火</span>
+<span class="hp">🥯 倫敦貝果</span>
+<span class="hp">🪨 石頭爺爺任務</span>
+</div>
+</div>
+<div class="score-grid">
+<div class="sc"><div class="sc-n">88</div><div class="sc-l">總評分 / 100</div></div>
+<div class="sc"><div class="sc-n">96</div><div class="sc-l">行程豐富度</div></div>
+<div class="sc"><div class="sc-n">90</div><div class="sc-l">路線邏輯</div></div>
+<div class="sc"><div class="sc-n">92</div><div class="sc-l">住宿選擇</div></div>
+<div class="sc"><div class="sc-n">72</div><div class="sc-l">⚠️ 時間緊湊</div></div>
+<div class="sc"><div class="sc-n">70</div><div class="sc-l">⚠️ 天候風險</div></div>
+</div>
+<div class="stit">✈️ 航班資訊</div>
+<div class="flight-card">
+<div><div class="ap">TPE</div><div class="fi">桃園機場</div><div class="fi" style="font-size:13px;font-weight:700;color:#1a7ab8">03:00</div><div class="fi">真航空 LJ764 ✦ 7/31（五）</div></div>
+<div class="arr"><div class="arr-ico">✈️</div><div class="arr-txt">2h 10m</div><div style="font-size:18px;color:#1a7ab8">→</div></div>
+<div class="fr"><div class="ap">CJU</div><div class="fi">濟州機場</div><div class="fi" style="font-size:13px;font-weight:700;color:#1a7ab8">06:10</div></div>
+</div>
+<div class="flight-card" style="background:#fafafa">
+<div><div class="ap">CJU</div><div class="fi">濟州機場</div><div class="fi" style="font-size:13px;font-weight:700;color:var(--sea-dark)">10:30</div><div class="fi">台灣虎航 IT655 ✦ 8/4（二）</div><div class="fi" style="font-size:10px;color:#888">🕐 飛行 2h 05m，韓國 KST 比台灣快 1h</div></div>
+<div class="arr"><div class="arr-ico">✈️</div><div class="arr-txt">2h 05m</div><div style="font-size:18px;color:var(--sea-dark)">→</div></div>
+<div class="fr"><div class="ap">TPE</div><div class="fi">桃園機場</div><div class="fi" style="font-size:13px;font-weight:700;color:var(--sea-dark)">11:35</div></div>
+</div>
+<div class="stit">🏨 住宿一覽</div>
+<table class="htl-tbl">
+<tr><th>夜次</th><th>住宿</th><th>地區</th><th>旅行社評估</th></tr>
+<tr><td>D1</td><td><strong>涯月殘香</strong><br/>Aewol Janhyang</td><td>涯月</td><td>✅ 夕陽/Flowave 完美配合，已訂 4 人房型 ✓</td></tr>
+<tr><td>D2</td><td><strong>Fine Hotel Jeju</strong></td><td>西歸浦</td><td>✅ 鄰近煙火 &amp; 黑豬肉街</td></tr>
+<tr><td>D3</td><td><strong>Ojorok</strong> 오조록</td><td>城山</td><td>✅ 設計感別墅，已訂 4 人房型 ✓</td></tr>
+<tr><td>D4</td><td><strong>Ventimo Hotel</strong></td><td>濟州市區</td><td>✅ 距機場 10–15 min，已訂 4 人房型 ✓</td></tr>
+</table>
+<div class="alrt ok"><div class="alrt-ico">⭐</div><div><h4>行程亮點</h4><ul>
+<li>紅眼機 + 君悅汗蒸幕回血，07:30 抵達開啟旅程 ✓</li>
+<li>住宿與動線高度吻合，每天移動效率佳</li>
+<li>Flowave 落火秀 19:30，晚餐排落火後（20:30），順序完美 ✓</li>
+<li>新緣橋煙火（8/1 週六）2025 年確認持續舉辦 ✓</li>
+<li>D3 從 Fine Hotel 出發，07:00 出發搭 08:30 牛島渡輪 ✓</li>
+<li>石頭爺爺任務貫穿全程 — 翰林、天使、咸德、舞劍 ✓</li>
+</ul></div></div>
+<div class="alrt warn"><div class="alrt-ico">🛠️</div><div><h4>旅行社調整建議</h4><ul>
+<li>D1 時間軸：君悅 07:30 → 蓮洞購物 → 午餐 → 梨湖 → 涯月 Check-in → 翰林 → Taenggeul → 해지개 → 晚餐 → Flowave 19:30 ✓</li>
+<li>D3 出發地為 Fine Hotel 西歸浦，07:00 出發 → 08:00 抵城山港 → 08:30 渡輪 ✓</li>
+<li>D4 Winniseu → 咸德步行約 10 分鐘 ✓</li>
+<li>D5 07:30 起床 → 08:00 退房 → 08:20 抵機場 → 08:30 Check-in ✓</li>
+<li>D2 西南四連刷縮減為 2 站（時間嚴重不足）</li>
+<li>D3 牛島：Fine Hotel <strong>07:00 出發</strong>搭 08:30 渡輪（車程 1 小時）✓</li>
+<li>D4 倫敦貝果：<strong>08:00 開店直衝</strong>，幾乎不用等</li>
+</ul></div></div>
+<div class="alrt risk"><div class="alrt-ico">🌀</div><div><h4>風險必備應對</h4><ul>
+<li>8月颱風季高峰 — 室內備案：ARTE MUSEUM / 濟州水族館</li>
+<li>牛島渡輪可能停航 — 天氣差直接切 Plan B</li>
+<li>D5 回程 — <strong>07:30 起床，08:00 退房</strong>叫 Kakao T，08:20 抵機場，08:30 Check-in ✓</li>
+</ul></div></div>
+</div>
+<!-- ══ ITINERARY ══ -->
+<div class="pg" id="pg-it">
+<div class="day-nav">
+<div class="db on" onclick="sd(0)"><div class="dn">Day 1</div><div class="dd">7/31 五</div></div>
+<div class="db" onclick="sd(1)"><div class="dn">Day 2</div><div class="dd">8/1 六</div></div>
+<div class="db" onclick="sd(2)"><div class="dn">Day 3</div><div class="dd">8/2 日</div></div>
+<div class="db" onclick="sd(3)"><div class="dn">Day 4</div><div class="dd">8/3 一</div></div>
+<div class="db" onclick="sd(4)"><div class="dn">Day 5</div><div class="dd">8/4 二</div></div>
+</div>
+<!-- DAY 1 -->
+<div class="dp on" id="d0">
+<div class="day-hero" style="background:linear-gradient(160deg,#0d1b2e,#1a4a7a)">
+<h2>🌊 Day 1 ✦ 7/31（五）</h2>
+<p>西北部：汗蒸幕回血 × 石頭爺爺任務 × 漢潭夕陽 × 落火表演</p>
+<span class="acc">🏨 涯月殘香 Aewol Janhyang（4人房）｜🌙 紅眼機不需起床，取車後先汗蒸補眠</span>
+</div>
+<div class="tl">
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">03:00 出發 ✈️ → 06:10 抵達 CJU</div>
+<div class="cn">真航空 LJ764 桃園 → 濟州（飛行 2h 10m）</div>
+<div class="cb">抵達後取車，備妥台灣駕照＋國際駕照正本。旺季取車手續約 45–90 分鐘。</div>
+<div class="tags"><span class="tg warn">⚠️ 旺季需提前預訂租車</span><span class="tg inf">建議 Lotte / SK 租車</span></div>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">07:30 – 09:30｜🚗 機場 → 君悅 約 15 分鐘</div>
+<div class="cn">♨️ 君悅酒店汗蒸幕（2小時回血補眠）</div>
+<div class="cb">紅眼機後深層放鬆，旺季建議提前確認是否需預約。</div>
+<div class="hours">⏰ 約 06:00 – 22:00</div>
+<div class="tags"><span class="tg ok">✅ 強力推薦</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/그랜드하얏트제주+찜질방" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">10:00 – 12:00｜🚗 君悅 → 蓮洞 約 10 分鐘（💡 君悅停車場可停車 5 小時，蓮洞走路約 15–20 分鐘可達）</div>
+<div class="cn">🛍️ 蓮洞（連洞）商圈採買</div>
+<div class="cb">
+          🥜 소랑스런제주（花生小子吊飾）<br/>
+          🧴 Mandarin Island（香水）<br/>
+          🪨 任務：天使爺爺（Angel-in-us 外牆，5分鐘搞定）、櫻花爺爺（麥當勞道南店）
+        </div>
+<div class="hours">⏰ 多數店 10:00 – 20:00</div>
+<a class="mapb" href="https://map.naver.com/p/search/소랑스런제주" target="_blank">📍 花生小子</a>
+<a class="mapb" href="https://map.naver.com/p/search/만다린아일랜드+제주" target="_blank">📍 香水店</a>
+<a class="mapb" href="https://map.naver.com/p/search/앤젤리너스+제주+연동" target="_blank">📍 天使爺爺</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">12:00 – 13:00｜🚗 蓮洞附近
+🍽️ 午餐｜蓮洞/老衡洞 周邊餐廳
+推薦：濟州黑豬定食、豬肉湯麵（고기국수）或輕食咖啡廳。
+⏰ 多數 11:30–14:00
+
+13:00 – 14:30｜🚗 蓮洞 → 梨湖 約 10 分鐘</div>
+<div class="cn">🐴 梨湖小馬燈塔 + 🍜 姊妹麵條（자매국수）</div>
+<div class="cb">梨湖燈塔打卡，燈塔旁姊妹麵條是濟州名物豬肉湯麵。</div>
+<div class="hours">⏰ 姊妹麵條 約 08:00 – 15:00（售完為止）</div>
+<div class="tags"><span class="tg warn">⚠️ 15:00 前常售罄，請提早</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/이호테우해변" target="_blank">📍 梨湖燈塔</a>
+<a class="mapb" href="https://map.naver.com/p/search/자매국수+제주" target="_blank">📍 姊妹麵條</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">13:45 – 14:15｜🚗 梨湖 → 涯月殘香 約 30 分鐘</div>
+<div class="cn">🏨 Check-in 涯月殘香 → 放行李稍作休息</div>
+<a class="mapb" href="https://map.naver.com/p/search/애월잔향" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">14:30 – 15:30｜🚗 飯店 → 翰林公園 約 40 分鐘</div>
+<div class="cn">🪨 翰林公園（最大石頭爺爺任務）</div>
+<div class="cb">仙人掌溫室、水族館、最大石頭爺爺群。<strong>16:30 前入場，約遊覽 1 小時</strong>。</div>
+<div class="hours">⏰ 08:30 – 18:00（夏季，最終入場 17:30）</div>
+<div class="tags"><span class="tg warn">⚠️ 16:30 前入場，遊覽約 1 小時</span></div>
+<div class="tip">🗺️ 翰林公園 → Taenggeul 約 30 分鐘</div>
+<a class="mapb" href="https://map.naver.com/p/search/한림공원" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">15:45 – 16:30｜🚗 翰林公園 → Taenggeul 約 30 分鐘</div>
+<div class="cn">🎀 Taenggeul（Hello Kitty 雜貨）</div>
+<div class="cb"><strong>⚠️ 18:00 關門！先逛 Taenggeul 再去咖啡廳。</strong><br/>Hello Kitty 雜貨選物，IG 打卡必訪。</div>
+<div class="hours">⏰ 10:00 – 18:00</div>
+<div class="tags"><span class="tg risk">🔴 18:00 關門，提早抵達！</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/탱글+애월" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">16:30 – 17:30｜🚶 Taenggeul → 해지개 步行約 20 分鐘 / 🚗 開車約 5 分鐘</div>
+<div class="cn">☀️ 해지개（海地開）— 漢潭海景咖啡廳</div>
+<div class="cb">海景視野絕佳，傍晚光線最美，夏季日落約 19:30–20:00。</div>
+<div class="hours">⏰ 約 10:00 – 21:00</div>
+<a class="mapb" href="https://map.naver.com/p/search/해지개카페+애월" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">19:00 出發｜🚗 涯月 → Flowave 約 20–25 分鐘（19:20 抵達）</div>
+<div class="cn">🔥 Flowave 落火表演（2025 年確認 ✓）</div>
+<div class="cb">落火祭每日舉行，<strong>19:30 開始</strong>（建議提早到佔位），表演約 30 分鐘，22:00 打烊。遇強風大雨取消。</div>
+<div class="hours">⏰ 09:00 – 22:00｜落火約 19:30</div>
+<div class="tags"><span class="tg ok">✅ 8月每日舉行</span><span class="tg risk">🌧️ 強風雨取消</span></div>
+<div class="tip">📱 出發當天 DM @flowave_jeju IG 確認｜落火後可直接去晚餐</div>
+<a class="mapb" href="https://naver.me/xQJeNQPn" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">20:30 – 22:00｜在翰林/涯月區域</div>
+<div class="cn">🍽️ 晚餐選項（二選一）</div>
+<div class="cb">
+<div style="background:#f0faf5;border-radius:8px;padding:10px;margin-bottom:8px;border-left:3px solid #2A9D70">
+<strong>Option A｜🥩 熟成도（숙성도）涯月店</strong><br/>
+            濟州熟成工法黑豬烤肉，口感細膩，為涯月首選。<br/>
+<span style="font-size:10px;color:#666">⏰ 17:00–22:00｜旺季需 Naver 預約</span>
+<a class="mapb" href="https://map.naver.com/p/search/숙성도+애월점" style="margin-top:5px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#fff8f0;border-radius:8px;padding:10px;border-left:3px solid #E8621A">
+<strong>Option B｜🐟 涯月辣燉白帶魚（갈치조림）</strong><br/>
+            濟州在地風味，辣燉白帶魚配白飯，CP 值高。<br/>
+<span style="font-size:10px;color:#666">⏰ 約 11:00–22:00（各店不同）</span>
+<a class="mapb" href="https://map.naver.com/p/search/애월+갈치조림" style="margin-top:5px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+</div>
+<div class="tags"><span class="tg warn">⚠️ Option A 旺季需預約</span></div>
+</div></div>
+</div>
+</div>
+<!-- DAY 2 -->
+<div class="dp" id="d1">
+<div class="day-hero" style="background:linear-gradient(160deg,#2d0a3e,#c41a6b)">
+<h2>🏎️ Day 2 ✦ 8/1（六）</h2>
+<p>西南部：重力賽車 × 可愛四連刷 × 新緣橋煙火</p>
+<span class="acc">🏨 Fine Hotel Jeju 西歸浦（2人房）｜⏰ 建議起床：08:30</span>
+</div>
+<div class="tl">
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">09:30 – 11:30｜🚗 涯月 → 9.81 Park 約 15 分鐘（09:10 出發）</div>
+<div class="cn">🏎️ 9.81 Park 重力賽車</div>
+<div class="cb">全濟州最熱門體驗，暑假旺季等候超長，<strong>必須提前購票</strong>。</div>
+<div class="hours">⏰ 09:30 – 18:00（週末延至 18:30）</div>
+<div class="tags"><span class="tg risk">🔴 必須提前 Klook 購票</span><span class="tg inf">₩30,000–35,000/人（×4 = ₩120,000–140,000）</span></div>
+<div class="tip">💡 Klook 預購約省 15%，現場購票可能等 1 小時以上</div>
+<a class="mapb" href="https://map.naver.com/p/search/9.81파크" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">12:00 – 13:00｜🚗 9.81 → 제주당 約 5 分鐘</div>
+<div class="cn">🌿 午餐：제주당（INFO 濟州堂）</div>
+<div class="cb">農場風大份量在地特色午餐，份量十足適合四人。</div>
+<div class="hours">⏰ 約 11:00 – 15:00</div>
+<a class="mapb" href="https://map.naver.com/p/search/제주당+서귀포" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">13:30 – 17:30｜西南可愛四連刷</div>
+<div class="cn">💛 西南可愛巡禮（建議順序）</div>
+<div class="cb">
+<div style="background:#fff8e1;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #D4891A">
+<strong>① 🖍️ 蠟筆小新快閃店</strong>（13:30–14:15，約 45min）<br/>
+<span style="font-size:10px;color:#666">⏰ 出發前確認是否仍開放（搜尋「크레용신찬 제주」）｜제주당 → 此處約 10 分鐘</span>
+<a class="mapb" href="https://map.naver.com/p/search/크레용신찬+제주" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#f0faf5;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #2A9D70">
+<strong>② 🌿 雪綠茶博物館（오설록）</strong>（14:30–16:00，約 1.5h）<br/>
+            綠色茶園景觀，可試飲綠茶，IG 必拍打卡。<br/>
+<span style="font-size:10px;color:#666">⏰ 09:00–18:00｜₩5,000（可折消費）｜🚗 蠟筆小新 → 此處約 10 分鐘</span>
+<a class="mapb" href="https://map.naver.com/p/search/오설록티뮤지엄" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#fff0f8;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #E8621A">
+<strong>③ 🎀 Hello Kitty Island（Optional）</strong>（16:10–17:00，約 50min）<br/>
+            Hello Kitty 主題館，必買周邊商品。時間緊可略過。<br/>
+<span style="font-size:10px;color:#666">⏰ 09:00–18:00｜₩15,000–18,000/人｜🚗 雪綠茶 → 此處約 15 分鐘</span>
+<a class="mapb" href="https://map.naver.com/p/search/헬로키티아일랜드+제주" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#f5f0ff;border-radius:8px;padding:9px;border-left:3px solid #8B5CF6">
+<strong>④ 🌸 山茶花之丘（카멜리아힐）</strong>（17:10–17:50，約 40min）<br/>
+            8月非山茶花季，但園內綠意盎然，傍晚光線美。<br/>
+<span style="font-size:10px;color:#666">⏰ 08:30–19:00（夏季）｜🚗 Kitty → 此處約 5 分鐘</span>
+<a class="mapb" href="https://map.naver.com/p/search/카멜리아힐" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+</div>
+<div class="tags"><span class="tg warn">⚠️ 每站嚴格控制時間</span><span class="tg inf">山茶花 → 柱狀節理約 15 分鐘</span></div>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">18:00 – 18:45｜🚗 山茶花之丘 → 大浦 約 15 分鐘</div>
+<div class="cn">🪨 大浦柱狀節理帶</div>
+<div class="cb">壯觀玄武岩六角柱群，傍晚光線最美。入場費 ₩2,000/人。停車場小，旺季提早到。</div>
+<div class="hours">⏰ 09:00–18:00（入場至 17:50）</div>
+<div class="tags"><span class="tg ok">✅ 傍晚最美</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/대포주상절리" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">18:50 前到場 ⭐ 19:00 準時開始｜🚗 大浦 → 新緣橋 約 30 分鐘</div>
+<div class="cn">🎆 西歸浦新緣橋煙火「금토금토 새연쇼」（2025 確認 ✓）</div>
+<div class="cb">每週五、六 19:00 開始，含煙火秀＋音樂分水秀＋現場演出。<strong>8/1 週六 ✓</strong></div>
+<div class="hours">⏰ 每週五六 19:00–20:40</div>
+<div class="tags"><span class="tg ok">✅ 2025 確認有效</span></div>
+<div class="tip">💡 19:00 前提早到佔位｜⚠️ 天地淵開車 5 分鐘（勿步行，約 20 分鐘）</div>
+<a class="mapb" href="https://map.naver.com/p/search/새연교+서귀포" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">煙火後｜🚗 新緣橋 → 天地淵 約 5 分鐘（步行要 20 分鐘，建議開車）</div>
+<div class="cn">💦 天地淵瀑布夜遊（Optional）</div>
+<div class="cb">夜間點燈浪漫感十足。⚠️ Naver Map 步行約 20 分鐘，開車 5 分鐘，停車場在瀑布入口旁。</div>
+<div class="hours">⏰ 09:00–22:00（入場至 21:40）</div>
+<a class="mapb" href="https://map.naver.com/p/search/천지연폭포" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">晚餐（煙火前或煙火後）</div>
+<div class="cn">🍽️ 晚餐選項（二選一）</div>
+<div class="cb">
+<div style="background:#f0faf5;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #2A9D70">
+<strong>Option A｜🥩 火果（화고）新市街店 — 黑豬肉</strong><br/>
+            西歸浦人氣黑豬肉，週六晚間人潮多，建議預約。<br/>
+<span style="font-size:10px;color:#666">⏰ 約 17:00–22:00</span>
+<a class="mapb" href="https://map.naver.com/p/search/화고+서귀포" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#fff8f0;border-radius:8px;padding:9px;border-left:3px solid #E8621A">
+<strong>Option B｜🐟 西歸浦白帶魚料理（갈치구이）</strong><br/>
+            濟州最具代表性海鮮，如 D1 沒吃到推薦此時補上。<br/>
+<span style="font-size:10px;color:#666">⏰ 約 11:00–21:00</span>
+<a class="mapb" href="https://map.naver.com/p/search/서귀포+갈치구이+맛집" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+</div>
+<div class="tags"><span class="tg warn">⚠️ 建議 Naver 預約</span></div>
+</div></div>
+</div>
+</div>
+<!-- DAY 3 -->
+<div class="dp" id="d2">
+<div class="day-hero" style="background:linear-gradient(160deg,#0a2e1a,#1a7a5a)">
+<h2>🐄 Day 3 ✦ 8/2（日）</h2>
+<p>東部：牛島果凍海一日遊 × 城山日出峰 × 海女表演</p>
+<span class="acc">🏨 Ojorok 오조록 城山（4人房）｜⏰ 建議起床：06:30（⚠️ 出發地：Fine Hotel 西歸浦，不是 Ojorok！車程約 1 小時）</span>
+</div>
+<div class="tl">
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">07:00 出發｜🚗 Fine Hotel（西歸浦）→ 城山港 約 1 小時</div>
+<div class="cn">🛥️ 城山港搭渡輪往牛島</div>
+<div class="cb">每 30 分鐘一班，<strong>船程約 15 分鐘</strong>，票價 ₩7,700 含島入場費（×4 = ₩30,800）。⚠️ Fine Hotel → 城山港約 1 小時，<strong>07:00 出發→08:00 抵港→搭 08:30 班次</strong>！</div>
+<div class="hours">⏰ 渡輪 08:00–18:00，每 30 分鐘一班｜船程約 15 分鐘</div>
+<div class="tags"><span class="tg risk">🌀 惡劣天氣停航，備 Plan B</span></div>
+<div class="tip">🌤️ Plan B：城山日出峰 + ARTE MUSEUM（沉浸式光影藝術）<br/>🗺️ 城山港停車場較小，建議早到</div>
+<a class="mapb" href="https://map.naver.com/p/search/성산항여객선터미널" target="_blank">📍 城山港</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">08:45 上島 – 12:30｜牛島上（搭08:30班）/ 09:15 – 12:30（搭09:00班）</div>
+<div class="cn">🏝️ 牛島環島（電動小車）</div>
+<div class="cb">
+          租電動小車環島最佳（₩10,000–15,000/人）。<br/>
+          🍚 <strong>漢拿山炒飯</strong>（牛島名物，造型超可愛）<br/>
+          🍦 <strong>花生冰淇淋</strong>（濃郁花生香）
+        </div>
+<div class="hours">⏰ 島上商家 09:00–18:00｜回程最晚船 18:00</div>
+<div class="tags"><span class="tg ok">✅ 果凍藍海水，必訪</span></div>
+<div class="tip">⚠️ 回程渡輪最晚 18:00，注意時間！</div>
+<a class="mapb" href="https://map.naver.com/p/search/우도" target="_blank">📍 牛島</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">13:00 – 14:30｜🚗 城山港 → 城山日出峰 約 10 分鐘</div>
+<div class="cn">⛰️ 城山日出峰 + 海女表演</div>
+<div class="cb">UNESCO 世界自然遺產，入場 ₩5,000（×4 = ₩20,000）。<br/>海女表演時間 13:00 / 14:30 / <strong>16:00</strong>，14:00 抵達可趕 14:30 場。</div>
+<div class="hours">⏰ 07:00–20:00（夏季）｜海女表演 13:00 / 14:30 / 16:00</div>
+<div class="tags"><span class="tg ok">✅ 世界遺產必訪</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/성산일출봉" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">14:30 – 16:00｜🚗 城山日出峰 → Orrrn 約 5 分鐘</div>
+<div class="cn">☕ Orrrn 建築美學咖啡廳</div>
+<div class="cb">設計師風格空間，傍晚光線絕美，旺季可能需等位。</div>
+<div class="hours">⏰ 約 09:00–19:00</div>
+<a class="mapb" href="https://map.naver.com/p/search/오른카페+성산" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">17:30 – 19:00｜在城山區域</div>
+<div class="cn">🍽️ 晚餐（提早吃，城山夜晚安靜）</div>
+<div class="cb">
+<div style="background:#f0faf5;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #2A9D70">
+<strong>Option A｜🥩 熱情豚（열정돈）城山店</strong><br/>
+            城山在地黑豬肉，建議 17:30–18:00 入座。<br/>
+<span style="font-size:10px;color:#666">⏰ 約 12:00–21:00</span>
+<a class="mapb" href="https://map.naver.com/p/search/열정돈+성산" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#fff8f0;border-radius:8px;padding:9px;border-left:3px solid #E8621A">
+<strong>Option B｜🦞 城山海鮮（성게국수 / 해물뚝배기）</strong><br/>
+            海膽湯麵或海鮮鍋，城山漁港旁食堂風味道地。<br/>
+<span style="font-size:10px;color:#666">⏰ 約 11:00–20:00（較早關門）</span>
+<a class="mapb" href="https://map.naver.com/p/search/성산+성게국수" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+</div>
+<div class="tags"><span class="tg warn">⚠️ 城山夜晚安靜，18:00 前用餐</span></div>
+</div></div>
+</div>
+</div>
+<!-- DAY 4 -->
+<div class="dp" id="d3">
+<div class="day-hero" style="background:linear-gradient(160deg,#0d1a3e,#2a4a9a)">
+<h2>🥯 Day 4 ✦ 8/3（一）</h2>
+<p>北部：貝果物件 × 咸德海灘 × 北海岸夕陽 × 東門採買</p>
+<span class="acc">🏨 Ventimo Hotel &amp; Residence 濟州市區（4人房）｜⏰ 建議起床：08:30</span>
+</div>
+<div class="tl">
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">09:40 抵達｜🚗 城山 → 倫敦貝果 約 40 分鐘（09:00 出發）</div>
+<div class="cn">🥯 London Bagel Museum 濟州店</div>
+<div class="cb">
+<strong>攻略：</strong><br/>
+          ① <strong>Catch Table APP</strong> 線上候位（09:00 開放取號，09:00 出發車上排）<br/>
+          ② 09:40 左右抵達，直接現場排隊或取號等叫<br/>
+          推薦：青蔥乳酪貝果（Spring Onion Pretzel）、楓糖山核桃
+        </div>
+<div class="hours">⏰ 08:00 – 18:00</div>
+<div class="tags"><span class="tg ok">✅ 08:00 直衝幾乎不用等</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/런던베이글뮤지엄+제주점" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">09:30 – 11:00｜🚶 倫敦貝果步行 5 分鐘</div>
+<div class="cn">🎨 Object Jeju — DIY 燙布貼體驗</div>
+<div class="cb">客製化燙布貼，紀念感十足，四人一起做超好玩。</div>
+<div class="hours">⏰ 約 10:00 – 19:00</div>
+<div class="tags"><span class="tg ok">✅ 與貝果同區，步行可達</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/오브젝트+제주" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">11:00 – 12:00｜🚗 Object Jeju → Winniseu 濟州 約 10 分鐘（非步行可達）</div>
+<div class="cn">🌸 Winniseu 濟州 — 濟州香水選物</div>
+<div class="cb">濟州自然香調選物店，推薦選購濟州限定香氛。與 Object Jeju 不同區，需開車前往。</div>
+<div class="hours">⏰ 約 10:00 – 19:00</div>
+<a class="mapb" href="https://map.naver.com/p/search/위니스제주" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">12:00 – 13:30｜🚶 Winniseu → 咸德海水浴場 步行約 10 分鐘</div>
+<div class="cn">🌊 咸德海水浴場 + 🪨 日光浴爺爺任務</div>
+<div class="cb">夏季最人氣海灘，水清沙細。日光浴爺爺裝置藝術在海灘旁，快速蒐集。四人可稍作休憩。</div>
+<div class="hours">⏰ 全天開放（夏季安全員 07:00–19:00）</div>
+<a class="mapb" href="https://map.naver.com/p/search/함덕해수욕장" target="_blank">📍 Naver</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">13:30 – 14:30｜在咸德附近</div>
+<div class="cn">🍽️ 午餐選項（二選一）</div>
+<div class="cb">
+<div style="background:#f0faf5;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #2A9D70">
+<strong>Option A｜🐟 白帶魚料理（갈치구이/갈치조림）</strong><br/>
+            濟州最具代表性海鮮，咸德或濟州市周邊皆有，強烈推薦。<br/>
+<a class="mapb" href="https://map.naver.com/p/search/함덕+갈치+맛집" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#fff8f0;border-radius:8px;padding:9px;border-left:3px solid #E8621A">
+<strong>Option B｜🍜 고기국수（豬肉湯麵）</strong><br/>
+            濟州另一名物，濃郁豬骨湯底拉麵，份量大適合四人。<br/>
+<a class="mapb" href="https://map.naver.com/p/search/제주시+고기국수+맛집" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+</div>
+</div></div>
+<div class="tli"><div class="dot gr"></div><div class="card">
+<div class="ct">15:00 – 16:30（四選一，視體力決定）｜🚗 咸德 → 各景點 約 20–40 分鐘</div>
+<div class="cn">🎡 下午彈性景點（四選一）</div>
+<div class="cb">
+<div style="background:#f5f0ff;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #8B5CF6">
+<strong>Option A｜🐻 Haribo Happy World</strong>（推薦，較近）<br/>
+            軟糖主題樂園，適合買伴手禮，距咸德約 25 分鐘。<br/>
+<span style="font-size:10px;color:#666">⏰ 09:00–18:00</span>
+<a class="mapb" href="https://map.naver.com/p/search/하리보해피월드+제주" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#fff0f8;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #E8621A">
+<strong>Option B｜🐾 Snoopy Garden</strong>（較遠，約 40 分鐘）<br/>
+            ₩17,000/人，建議 Klook 預購。Snoopy 粉絲必訪。<br/>
+<span style="font-size:10px;color:#666">⏰ 09:00–18:00（最終入場 17:00）</span>
+<a class="mapb" href="https://map.naver.com/p/search/스누피가든" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+<div style="background:#f0faf5;border-radius:8px;padding:9px;border-left:3px solid #2A9D70">
+<strong>Option C｜🎨 ARTE MUSEUM 沉浸式光影藝術</strong><br/>
+            四人皆宜，約 1–1.5h，距咸德約 20 分鐘。<br/>
+<span style="font-size:10px;color:#666">⏰ 09:00–20:00</span>
+<a class="mapb" href="https://map.naver.com/p/search/아르떼뮤지엄+제주" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver</a>
+</div>
+</div>
+<div style="background:#fff8e6;border-radius:8px;padding:9px;margin-bottom:7px;border-left:3px solid #C49A00">
+<strong>Option D｜💆 濟州醫美體驗</strong><br/>
+皮膚科輕醫美，濟州市區多家診所。推薦：水光針、玻尿酸、皮膚管理。<br/>
+⚠️ 建議出發前在台灣先線上預約（避免語言問題）。<br/>
+<span style="font-size:10px;color:#666">⏰ 依診所預約時間｜💡 Wonjin / 清潭皮膚科 / 濟州市區</span>
+<a class="mapb" href="https://map.naver.com/p/search/제주시+피부과" style="margin-top:4px;display:inline-flex" target="_blank">📍 Naver搜尋</a>
+</div>
+<div class="tags"><span class="tg gr">四選一</span><span class="tg warn">⚠️ 17:30 前需出發往龍潭夕陽</span></div>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">17:30 – 19:30｜🚗 各景點 → 龍潭 約 20 分鐘</div>
+<div class="cn">🌅 北海岸夕陽精華：Merci Jeju + Hugely Jeju</div>
+<div class="cb">
+<strong>Merci Jeju</strong>：龍潭一帶質感選物店 → <strong>Hugely Jeju</strong>：波浪地板＋橘子冰淇淋＋夕陽。<br/>
+          夏季日落約 19:30–20:00，這是行程最美時刻 ✨
+        </div>
+<div class="hours">⏰ Hugely 約 10:00–21:00</div>
+<div class="tags"><span class="tg ok">✅ 行程精華</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/Merci+Jeju" target="_blank">📍 Merci</a>
+<a class="mapb" href="https://map.naver.com/p/search/허글리제주" target="_blank">📍 Hugely</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">19:30 – 21:30｜🚗 龍潭 → 東門市場 約 10 分鐘</div>
+<div class="cn">🏪 東門市場晚餐 + 最後採買 + 🪨 舞劍爺爺任務</div>
+<div class="cb">濟州最大傳統市場，熱鬧夜市氣氛。舞劍爺爺在 Manta Hotel 外牆，步行可達。<br/><strong>⚠️ 伴手禮在此採買！D5 無時間</strong></div>
+<div class="hours">⏰ 市場約 07:00–22:00（夜市攤位至 24:00）</div>
+<a class="mapb" href="https://map.naver.com/p/search/제주동문시장" target="_blank">📍 東門市場</a>
+<a class="mapb" href="https://map.naver.com/p/search/만타호텔+제주+돌하르방" target="_blank">📍 舞劍爺爺</a>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">21:30｜🚗 東門市場 → 租車公司 約 10 分鐘 → 計程車回飯店 約 10 分</div>
+<div class="cn">⛽ 加滿油 → 🚗 D4 晚上還車（推薦）</div>
+<div class="cb">
+<strong>建議 D4 晚上還車</strong>，D5 早上改搭 Kakao T 計程車到機場（約 10–15 分鐘，₩8,000–12,000）。<br/>
+          好處：D5 早上不用趕還車，可以稍晚起床（06:30 出發即可）。<br/>
+          還車前先加滿油（保留 10 分鐘加油時間）。
+        </div>
+<div class="tags"><span class="tg ok">✅ 推薦前一晚還車</span><span class="tg inf">計程車費約 ₩8,000–12,000</span></div>
+<a class="mapb" href="https://map.naver.com/p/search/제주공항+렌트카+반납" target="_blank">📍 還車點</a>
+</div></div>
+</div>
+</div>
+<!-- DAY 5 -->
+<div class="dp" id="d4">
+<div class="day-hero" style="background:linear-gradient(160deg,#0d0d1a,#2a2a3a)">
+<h2>✈️ Day 5 ✦ 8/4（二）</h2>
+<p>返程日 — 已還車，搭計程車到機場，從容出發！</p>
+<span class="acc">虎航 IT655｜10:30 CJU → 11:35 TPE（飛行 2h 05m，時差 -1h）</span>
+</div>
+<div class="alrt ok" style="margin-bottom:14px"><div class="alrt-ico">✅</div><div>
+<h4>D4 晚上已還車 → D5 輕鬆很多！</h4>
+<p><strong>07:30</strong> 起床・整理行李（前一晚先打包好）<br/>
+<strong>08:00</strong> 退房・叫 Kakao T 計程車<br/>
+<strong>08:05</strong> 出發 → CJU（約 10–15 分鐘車程）<br/>
+<strong>08:20</strong> 抵達 CJU 航廈<br/>
+<strong>08:30</strong> 辦理 Check-in &amp; 托運（虎航建議起飛前 90 分鐘完成）<br/>
+<strong>09:00</strong> 通關安檢完畢・進候機室<br/>
+<strong>10:30</strong> 起飛 ✈️ → <strong>11:35</strong> 抵達桃園（台灣時間）</p>
+</div></div>
+<div class="tl">
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">07:30 起床</div>
+<div class="cn">⏰ 起床 → 整理行李 → 08:00 退房</div>
+<div class="cb">前一晚先把托運行李打包好，早上只確認隨身物品即可。</div>
+<div class="tags"><span class="tg ok">✅ 已還車，不用趕！</span></div>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">08:00 退房 → 叫 Kakao T → 08:20 抵達機場</div>
+<div class="cn">🚕 Kakao T 計程車前往 CJU</div>
+<div class="cb">Ventimo → 機場約 10–15 分鐘，費用約 ₩8,000–12,000。</div>
+<a class="mapb" href="https://map.naver.com/p/search/제주국제공항" target="_blank">📍 CJU 機場</a>
+</div></div>
+<div class="tli"><div class="dot"></div><div class="card">
+<div class="ct">08:30 – 09:30</div>
+<div class="cn">✈️ 辦理 Check-in / 托運 → 通關安檢 → 候機</div>
+<div class="cb">虎航建議起飛前 90 分鐘前辦理完畢。候機室可快速採購最後機場伴手禮。</div>
+</div></div>
+<div class="tli"><div class="dot or"></div><div class="card">
+<div class="ct">10:30 起飛</div>
+<div class="cn">✈️ 虎航 IT655 → 11:35 抵達桃園（台灣時間）</div>
+<div class="cb">飛行 2h 05m，韓國時間 12:35 落地，換算台灣時間 11:35。期待下次再訪濟州！🍊</div>
+</div></div>
+</div>
+</div>
+</div>
+<!-- ══ WEATHER ══ -->
+<div class="pg" id="pg-wx">
+<div class="alrt warn" style="margin-bottom:16px"><div class="alrt-ico">🌀</div><div><h4>8月濟州氣候警示</h4><p>夏季高温潮濕，7–9月每月降雨量超過 200mm，<strong>8月為颱風侵襲高峰期</strong>。每日追蹤天氣，準備室內備案。</p></div></div>
+<div class="wx-grid">
+<div class="wx"><div class="wx-ic">☀️</div><div>
+<div class="wx-nm">濟州市區（全程參考）</div>
+<div class="wx-temp">25–30°C</div>
+<div class="wx-d">炎熱潮濕，偶有午後雷陣雨</div>
+<div class="wx-tip">👗 短袖涼鞋防曬 SPF50+，摺疊傘必備<br/>🧊 室內冷氣非常強，薄外套必帶</div>
+<a class="wxl" href="https://www.accuweather.com/zh/kr/jeju/224209/weather-forecast/224209" target="_blank">🔗 AccuWeather 即時預報</a>
+</div></div>
+<div class="wx"><div class="wx-ic">🌤️</div><div>
+<div class="wx-nm">涯月・翰林（D1）西北部</div>
+<div class="wx-temp">25–29°C</div>
+<div class="wx-d">海風稍涼，夕陽壯麗</div>
+<div class="wx-tip">🌅 日落 19:30–20:00<br/>🔥 Flowave 落火遇強風取消，出發前確認</div>
+</div></div>
+<div class="wx"><div class="wx-ic">⛅</div><div>
+<div class="wx-nm">西歸浦（D2）南部</div>
+<div class="wx-temp">24–29°C</div>
+<div class="wx-d">偶有短暫驟雨</div>
+<div class="wx-tip">🎆 新緣橋煙火遇雨取消，務必查天氣動態<br/>🪨 柱狀節理帶濕滑注意安全</div>
+<a class="wxl" href="https://www.accuweather.com/zh/kr/seogwipo/224210/weather-forecast/224210" target="_blank">🔗 AccuWeather 即時預報</a>
+</div></div>
+<div class="wx"><div class="wx-ic">🌊</div><div>
+<div class="wx-nm">城山・牛島（D3）東部</div>
+<div class="wx-temp">24–28°C</div>
+<div class="wx-d">天氣變化最快速，多雲常見</div>
+<div class="wx-tip">🛥️ 牛島渡輪惡劣天氣停航，備 Plan B<br/>☀️ Plan B：城山日出峰 + ARTE MUSEUM</div>
+</div></div>
+<div class="wx"><div class="wx-ic">🏠</div><div>
+<div class="wx-nm">颱風 / 大雨備案</div>
+<div class="wx-temp">室內推薦</div>
+<div class="wx-d">8月颱風季高峰，啟動以下室內備案</div>
+<div class="wx-tip">
+        ✅ <strong>ARTE MUSEUM</strong> 沉浸式藝術（09:00–20:00）<br/>
+        ✅ <strong>濟州水族館 Aqua Planet</strong>（10:00–19:00）<br/>
+        ✅ <strong>東門市場</strong>（有頂棚遮雨）<br/>
+        ✅ <strong>濟州민속자연사박물관</strong>（09:00–18:00）
+      </div>
+</div></div>
+</div>
+<div class="stit">👗 8月穿搭建議</div>
+<div class="alrt ok"><div class="alrt-ico">👔</div><div><h4>必帶清單</h4>
+<p>短袖 T-shirt（主力）✦ 輕便短褲/裙 ✦ <strong>防曬乳 SPF50+（最重要！）</strong> ✦ 太陽眼鏡 ✦ 遮陽帽 ✦ 摺疊雨傘 ✦ 薄外套（室內冷氣）✦ 舒適步行鞋 ✦ 涼鞋</p>
+</div></div>
+</div>
+<!-- ══ PACKING ══ -->
+<div class="pg" id="pg-pk">
+<div class="stit">✅ 出發前待辦清單</div>
+<div style="margin-bottom:20px">
+<div class="todo-item"><input id="td1" onchange="upk()" type="checkbox"/><label for="td1">🪪 辦理國際駕照（台灣監理站，需提前 2–3 週申請，費用約 NT$250）</label></div>
+<div class="todo-item"><input id="td2" onchange="upk()" type="checkbox"/><label for="td2">🚗 預訂租車（Lotte Rent-A-Car / SK Rent-A-Car，旺季必須提前至少 1 個月）</label></div>
+<div class="todo-item"><input id="td3" onchange="upk()" type="checkbox"/><label for="td3">🏎️ 9.81 Park 門票提前購票（Klook 或官網，暑假完全供不應求）</label></div>
+<div class="todo-item"><input id="td4" onchange="upk()" type="checkbox"/><label for="td4">🎀 Hello Kitty Island（🚗 雪綠茶 → Kitty 約 15 分鐘） 門票（KKday 或 Klook 折扣票）</label></div>
+<div class="todo-item"><input id="td5" onchange="upk()" type="checkbox"/><label for="td5">🥩 熟成도 涯月店訂位（Naver Maps 內訂位功能，出發前 1 週）</label></div>
+<div class="todo-item"><input id="td6" onchange="upk()" type="checkbox"/><label for="td6">🥩 火果（화고）黑豬肉訂位（Catch Table APP 或 Naver，週六旺季）</label></div>
+<div class="todo-item"><input id="td7" onchange="upk()" type="checkbox"/><label for="td7">🥯 倫敦貝果：決定 08:00 直衝或 Catch Table 線上候位（09:00 開放取號）</label></div>
+<div class="todo-item"><input id="td8" onchange="upk()" type="checkbox"/><label for="td8">📱 下載 APP：Naver Map（導航）、Catch Table（訂位）、Kakao T（叫車）</label></div>
+<div class="todo-item"><input id="td9" onchange="upk()" type="checkbox"/><label for="td9">💳 WOWPASS 卡（換匯 + T-money 合一，機場或網路預訂）</label></div>
+<div class="todo-item"><input id="td10" onchange="upk()" type="checkbox"/><label for="td10">📡 購買韓國 eSIM / SIM 卡（KKday / Klook，出發前購買較便宜）</label></div>
+<div class="todo-item"><input id="td11" onchange="upk()" type="checkbox"/><label for="td11">🔌 購買韓規 4.8mm 圓形轉接頭（非歐規 4.0mm，在台先買）</label></div>
+<div class="todo-item"><input id="td12" onchange="upk()" type="checkbox"/><label for="td12">🌀 出發前 3 天起每日追蹤颱風動態（韓國氣象廳 kma.go.kr）</label></div>
+<div class="todo-item"><input id="td13" onchange="upk()" type="checkbox"/><label for="td13">🛥️ D3 前確認牛島渡輪天氣，準備 Plan B 行程</label></div>
+<div class="todo-item"><input id="td14" onchange="upk()" type="checkbox"/><label for="td14">🔥 D1 出發當天 DM @flowave_jeju IG 確認落火是否舉行</label></div>
+<div class="todo-item"><input id="td15" onchange="upk()" type="checkbox"/><label for="td15">✈️ 確認旅遊保險（含醫療、班機延誤、颱風取消）</label></div>
+</div>
+<div class="stit">🧳 行李打包清單</div>
+<div class="pack-prog-lbl" id="pkLbl">0 / 0 件已確認</div>
+<div class="pack-bar"><div class="pack-fill" id="pkBar" style="width:0%"></div></div>
+<div class="pgrid" id="pkGrid">
+<div class="pcat"><h4>📄 重要文件</h4>
+<div class="pi"><input id="pk1" onchange="upk()" type="checkbox"/><label for="pk1">護照（效期 6 個月以上）</label></div>
+<div class="pi"><input id="pk2" onchange="upk()" type="checkbox"/><label for="pk2">台灣駕照（正本）</label></div>
+<div class="pi"><input id="pk3" onchange="upk()" type="checkbox"/><label for="pk3">國際駕照（正本）</label></div>
+<div class="pi"><input id="pk4" onchange="upk()" type="checkbox"/><label for="pk4">機票確認信（電子票）</label></div>
+<div class="pi"><input id="pk5" onchange="upk()" type="checkbox"/><label for="pk5">住宿確認單 × 4</label></div>
+<div class="pi"><input id="pk6" onchange="upk()" type="checkbox"/><label for="pk6">旅遊保險保單</label></div>
+<div class="pi"><input id="pk7" onchange="upk()" type="checkbox"/><label for="pk7">租車預訂確認</label></div>
+</div>
+<div class="pcat"><h4>🔌 電器數位</h4>
+<div class="pi"><input id="pk8" onchange="upk()" type="checkbox"/><label for="pk8">韓規 4.8mm 圓形轉接頭</label></div>
+<div class="pi"><input id="pk9" onchange="upk()" type="checkbox"/><label for="pk9">手機充電線</label></div>
+<div class="pi"><input id="pk10" onchange="upk()" type="checkbox"/><label for="pk10">行動電源（飛機限制 20000mAh）</label></div>
+<div class="pi"><input id="pk11" onchange="upk()" type="checkbox"/><label for="pk11">相機 + 充電器</label></div>
+<div class="pi"><input id="pk12" onchange="upk()" type="checkbox"/><label for="pk12">韓國 eSIM 已啟用</label></div>
+</div>
+<div class="pcat"><h4>👗 夏季衣物</h4>
+<div class="pi"><input id="pk13" onchange="upk()" type="checkbox"/><label for="pk13">短袖 T-shirt × 5+</label></div>
+<div class="pi"><input id="pk14" onchange="upk()" type="checkbox"/><label for="pk14">輕便短褲 / 裙 × 3</label></div>
+<div class="pi"><input id="pk15" onchange="upk()" type="checkbox"/><label for="pk15">薄外套（室內冷氣必備）</label></div>
+<div class="pi"><input id="pk16" onchange="upk()" type="checkbox"/><label for="pk16">舒適步行鞋</label></div>
+<div class="pi"><input id="pk17" onchange="upk()" type="checkbox"/><label for="pk17">涼鞋 / 夾腳拖</label></div>
+<div class="pi"><input id="pk18" onchange="upk()" type="checkbox"/><label for="pk18">內衣褲 × 5（各自）</label></div>
+</div>
+<div class="pcat"><h4>🧴 防曬盥洗</h4>
+<div class="pi"><input id="pk19" onchange="upk()" type="checkbox"/><label for="pk19">防曬乳 SPF50+（最重要！）</label></div>
+<div class="pi"><input id="pk20" onchange="upk()" type="checkbox"/><label for="pk20">遮陽帽</label></div>
+<div class="pi"><input id="pk21" onchange="upk()" type="checkbox"/><label for="pk21">太陽眼鏡</label></div>
+<div class="pi"><input id="pk22" onchange="upk()" type="checkbox"/><label for="pk22">摺疊雨傘</label></div>
+<div class="pi"><input id="pk23" onchange="upk()" type="checkbox"/><label for="pk23">洗面乳 / 保養品</label></div>
+<div class="pi"><input id="pk24" onchange="upk()" type="checkbox"/><label for="pk24">牙刷 / 牙膏</label></div>
+</div>
+<div class="pcat"><h4>💊 藥品備品</h4>
+<div class="pi"><input id="pk25" onchange="upk()" type="checkbox"/><label for="pk25">腸胃藥（止瀉 / 制酸）</label></div>
+<div class="pi"><input id="pk26" onchange="upk()" type="checkbox"/><label for="pk26">止痛藥（普拿疼等）</label></div>
+<div class="pi"><input id="pk27" onchange="upk()" type="checkbox"/><label for="pk27">暈車藥</label></div>
+<div class="pi"><input id="pk28" onchange="upk()" type="checkbox"/><label for="pk28">OK 繃 / 防水貼</label></div>
+<div class="pi"><input id="pk34" onchange="upk()" type="checkbox"/><label for="pk34">過敏藥</label></div>
+<div class="pi"><input id="pk35" onchange="upk()" type="checkbox"/><label for="pk35">消炎藥膏</label></div>
+</div>
+<div class="pcat"><h4>💳 金融卡券</h4>
+<div class="pi"><input id="pk29" onchange="upk()" type="checkbox"/><label for="pk29">海外回饋信用卡（×2 人）</label></div>
+<div class="pi"><input id="pk30" onchange="upk()" type="checkbox"/><label for="pk30">韓幣現金（每人 NT$5,000 備用）</label></div>
+<div class="pi"><input id="pk31" onchange="upk()" type="checkbox"/><label for="pk31">WOWPASS 卡</label></div>
+<div class="pi"><input id="pk32" onchange="upk()" type="checkbox"/><label for="pk32">9.81 Park 票券（Klook）</label></div>
+<div class="pi"><input id="pk33" onchange="upk()" type="checkbox"/><label for="pk33">Hello Kitty Island 票券</label></div>
+<div class="pi"><input id="pk36" onchange="upk()" type="checkbox"/><label for="pk36">Snoopy Garden 票券（若選此行程）</label></div>
+</div>
+<div class="pcat"><h4>🧺 其他雜物</h4>
+<div class="pi"><input id="pk37" onchange="upk()" type="checkbox"/><label for="pk37">環保袋 / 折疊購物袋</label></div>
+<div class="pi"><input id="pk38" onchange="upk()" type="checkbox"/><label for="pk38">拉鍊夾鏈袋（裝濕物）</label></div>
+<div class="pi"><input id="pk39" onchange="upk()" type="checkbox"/><label for="pk39">頸枕（紅眼機必備）</label></div>
+<div class="pi"><input id="pk40" onchange="upk()" type="checkbox"/><label for="pk40">耳塞 / 眼罩（紅眼機）</label></div>
+<div class="pi"><input id="pk41" onchange="upk()" type="checkbox"/><label for="pk41">濕紙巾</label></div>
+<div class="pi"><input id="pk42" onchange="upk()" type="checkbox"/><label for="pk42">體香劑（夏天必備）</label></div>
+</div>
+</div>
+<!-- ADD CUSTOM ITEM -->
+<div style="background:#fff;border-radius:var(--r);padding:13px;box-shadow:var(--sh);margin-top:10px">
+<h4 style="font-size:12px;font-weight:700;margin-bottom:9px">➕ 新增自訂項目</h4>
+<div style="display:flex;gap:7px">
+<input id="pkNewItem" placeholder="輸入行李項目..." style="flex:1;padding:8px 10px;border:1px solid #ddd;border-radius:8px;font-size:12px" type="text"/>
+<select id="pkNewCat" style="padding:8px;border:1px solid #ddd;border-radius:8px;font-size:12px">
+<option>📄文件</option><option>🔌電器</option><option>👗衣物</option>
+<option>🧴防曬</option><option>💊藥品</option><option>💳卡券</option><option>🧺其他</option>
+</select>
+<button onclick="addPackItem()" style="background:var(--sea-dark);color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:12px;cursor:pointer">＋</button>
+</div>
+<div id="pkCustomList" style="margin-top:8px"></div>
+</div>
+</div>
+<!-- ══ SHOPPING ══ -->
+<div class="pg" id="pg-sh">
+<div class="shop-tabs">
+<div class="sht on" onclick="ss('buy')">🛍️ 必買</div>
+<div class="sht" onclick="ss('eat')">🍜 必吃</div>
+<div class="sht" onclick="ss('see')">📸 必看</div>
+</div>
+<div class="ss on" id="ss-buy">
+<div class="shi"><div class="shi-ic">🥜</div><div><div class="shi-nm">花生小子吊飾</div><div class="shi-d">소랑스런제주 濟州限定可愛吊飾，多種款式</div><div class="shi-loc">📍 蓮洞商圈 D1</div><div class="shi-hrs">⏰ 約 11:00–20:00</div></div></div>
+<div class="shi"><div class="shi-ic">🌸</div><div><div class="shi-nm">Mandarin Island 香水</div><div class="shi-d">濟州橘子香調特色香水，濃郁不膩</div><div class="shi-loc">📍 蓮洞商圈 D1</div><div class="shi-hrs">⏰ 約 10:00–20:00</div></div></div>
+<div class="shi"><div class="shi-ic">🎀</div><div><div class="shi-nm">Taenggeul Hello Kitty 雜貨</div><div class="shi-d">涯月限定 Hello Kitty 精品雜貨，種類豐富</div><div class="shi-loc">📍 涯月 D1（先逛！18:00 關門）</div><div class="shi-hrs" style="background:var(--risk-bg);color:var(--risk)">⏰ 10:00–18:00 ⚠️</div></div></div>
+<div class="shi"><div class="shi-ic">🎨</div><div><div class="shi-nm">Object Jeju DIY 燙布貼</div><div class="shi-d">客製化燙布貼體驗，自己設計！</div><div class="shi-loc">📍 東北部 D4</div><div class="shi-hrs">⏰ 約 10:00–19:00</div></div></div>
+<div class="shi"><div class="shi-ic">🌿</div><div><div class="shi-nm">Winniseu 濟州 香水</div><div class="shi-d">自然素材香調選物店，濟州感十足</div><div class="shi-loc">📍 東北部 D4</div><div class="shi-hrs">⏰ 約 10:00–19:00</div></div></div>
+<div class="shi"><div class="shi-ic">🍊</div><div><div class="shi-nm">濟州橘子伴手禮</div><div class="shi-d">橘子巧克力、橘子乾、橘子果醬 — 東門市場最齊全</div><div class="shi-loc">📍 東門市場 D4（最後採買）</div><div class="shi-hrs">⏰ 市場 07:00–22:00</div></div></div>
+<div class="shi"><div class="shi-ic">🧴</div><div><div class="shi-nm">韓國藥妝</div><div class="shi-d">防曬、精華液、面膜、護手霜</div><div class="shi-loc">📍 蓮洞 / 東門市場附近藥妝店</div><div class="shi-hrs">⏰ 約 10:00–22:00</div></div></div>
+<div class="shi"><div class="shi-ic">🍫</div><div><div class="shi-nm">濟州黑豬肉零食 / 限定泡麵</div><div class="shi-d">濟州限定口味，朋友最愛的伴手禮</div><div class="shi-loc">📍 東門市場 / 便利商店</div></div></div>
+<!-- custom add -->
+<div id="sh-custom-buy"></div>
+<div style="background:#fff;border-radius:10px;padding:10px 12px;box-shadow:var(--sh);margin-top:4px;display:flex;gap:7px;align-items:center">
+<input id="shBuyName" placeholder="新增必買..." style="flex:1;padding:7px 9px;border:1px solid #ddd;border-radius:7px;font-size:12px" type="text"/>
+<input id="shBuyLoc" placeholder="地點/天" style="width:90px;padding:7px 9px;border:1px solid #ddd;border-radius:7px;font-size:12px" type="text"/>
+<button onclick="addShop('buy')" style="background:var(--mandarin);color:#fff;border:none;border-radius:7px;padding:7px 12px;font-size:12px;cursor:pointer;white-space:nowrap">＋新增</button>
+</div>
+</div>
+<div class="ss" id="ss-eat">
+<div class="shi"><div class="shi-ic">🍜</div><div><div class="shi-nm">姊妹麵條（자매국수）</div><div class="shi-d">濟州招牌豬肉湯麵，在地人最愛，通常 15:00 前售罄</div><div class="shi-loc">📍 梨湖燈塔旁 D1</div><div class="shi-hrs" style="background:var(--risk-bg);color:var(--risk)">⏰ 08:00–15:00（售完即止）⚠️</div></div></div>
+<div class="shi"><div class="shi-ic">🥩</div><div><div class="shi-nm">熟成도 黑豬肉（涯月店）</div><div class="shi-d">熟成工法濟州黑豬烤肉，口感細膩</div><div class="shi-loc">📍 涯月 D1 晚餐</div><div class="shi-hrs">⏰ 約 17:00–22:00｜需預約</div></div></div>
+<div class="shi"><div class="shi-ic">🥩</div><div><div class="shi-nm">火果（화고）黑豬肉</div><div class="shi-d">西歸浦人氣黑豬肉名店</div><div class="shi-loc">📍 西歸浦新市街 D2 晚餐</div><div class="shi-hrs">⏰ 約 17:00–22:00｜需預約</div></div></div>
+<div class="shi"><div class="shi-ic">🍚</div><div><div class="shi-nm">漢拿山炒飯</div><div class="shi-d">牛島名物，炒飯呈現漢拿山造型，超可愛</div><div class="shi-loc">📍 牛島 D3</div><div class="shi-hrs">⏰ 島上店家 09:00–18:00</div></div></div>
+<div class="shi"><div class="shi-ic">🍦</div><div><div class="shi-nm">花生冰淇淋</div><div class="shi-d">牛島特產，濃郁花生香草風味</div><div class="shi-loc">📍 牛島 D3</div><div class="shi-hrs">⏰ 09:00–18:00</div></div></div>
+<div class="shi"><div class="shi-ic">🥯</div><div><div class="shi-nm">倫敦貝果博物館（推薦：青蔥乳酪）</div><div class="shi-d">08:00 直衝幾乎不用等，Spring Onion Pretzel 是招牌</div><div class="shi-loc">📍 東北部 D4</div><div class="shi-hrs">⏰ 08:00–18:00</div></div></div>
+<div class="shi"><div class="shi-ic">🍊</div><div><div class="shi-nm">Hugely Jeju 橘子冰淇淋</div><div class="shi-d">波浪地板咖啡廳，配夕陽享用，絕美</div><div class="shi-loc">📍 龍潭 D4 夕陽時間</div><div class="shi-hrs">⏰ 約 10:00–21:00</div></div></div>
+<div class="shi"><div class="shi-ic">🐟</div><div><div class="shi-nm">白帶魚 / 明珍鮑魚</div><div class="shi-d">濟州最具代表性海鮮，強烈推薦不要錯過</div><div class="shi-loc">📍 D4 午餐（Optional）</div></div></div>
+<div id="sh-custom-eat"></div>
+<div style="background:#fff;border-radius:10px;padding:10px 12px;box-shadow:var(--sh);margin-top:4px;display:flex;gap:7px;align-items:center">
+<input id="shEatName" placeholder="新增必吃..." style="flex:1;padding:7px 9px;border:1px solid #ddd;border-radius:7px;font-size:12px" type="text"/>
+<input id="shEatLoc" placeholder="地點/天" style="width:90px;padding:7px 9px;border:1px solid #ddd;border-radius:7px;font-size:12px" type="text"/>
+<button onclick="addShop('eat')" style="background:var(--mandarin);color:#fff;border:none;border-radius:7px;padding:7px 12px;font-size:12px;cursor:pointer;white-space:nowrap">＋新增</button>
+</div>
+</div>
+<div class="ss" id="ss-see">
+<div class="shi"><div class="shi-ic">🔥</div><div><div class="shi-nm">Flowave 落火表演</div><div class="shi-d">8月每日舉行，火焰舞蹈 + 音樂，濟州最特別的夜晚體驗</div><div class="shi-loc">📍 翰林邑 D1</div><div class="shi-hrs">⏰ 開放 09:00–22:00｜落火 19:30–20:00</div></div></div>
+<div class="shi"><div class="shi-ic">🌅</div><div><div class="shi-nm">涯月漢潭海岸夕陽</div><div class="shi-d">濟州最美夕陽帶之一，步道悠閒，咖啡廳林立</div><div class="shi-loc">📍 涯月 D1 傍晚</div><div class="shi-hrs">⏰ 全天開放｜日落約 19:30–20:00</div></div></div>
+<div class="shi"><div class="shi-ic">🎆</div><div><div class="shi-nm">新緣橋煙火秀</div><div class="shi-d">每週五六 19:00，煙火+分水秀+演出，2025年確認有效</div><div class="shi-loc">📍 西歸浦新緣橋 D2（週六）</div><div class="shi-hrs">⏰ 每週五六 19:00–20:40</div></div></div>
+<div class="shi"><div class="shi-ic">🏝️</div><div><div class="shi-nm">牛島果凍海景</div><div class="shi-d">清澈果凍藍海水，電動小車環島，台灣遊客必訪</div><div class="shi-loc">📍 牛島 D3</div><div class="shi-hrs">⏰ 渡輪 08:00–18:00｜島上 09:00–18:00</div></div></div>
+<div class="shi"><div class="shi-ic">⛰️</div><div><div class="shi-nm">城山日出峰 + 海女表演</div><div class="shi-d">UNESCO 世界自然遺產，海女文化獨特，下午場 16:00</div><div class="shi-loc">📍 城山 D3</div><div class="shi-hrs">⏰ 07:00–20:00｜海女 13:00/14:30/16:00</div></div></div>
+<div class="shi"><div class="shi-ic">🪨</div><div><div class="shi-nm">大浦柱狀節理帶</div><div class="shi-d">壯觀玄武岩六角柱群，傍晚光線最美</div><div class="shi-loc">📍 西歸浦 D2</div><div class="shi-hrs">⏰ 09:00–18:00（入場至 17:50）</div></div></div>
+<div class="shi"><div class="shi-ic">🌊</div><div><div class="shi-nm">咸德海水浴場</div><div class="shi-d">夏季最人氣海灘，水清沙細，日光浴爺爺裝置藝術</div><div class="shi-loc">📍 北部 D4</div><div class="shi-hrs">⏰ 全年開放（夏季旺季 07:00–19:00 有安全員）</div></div></div>
+<div class="shi"><div class="shi-ic">🥯</div><div><div class="shi-nm">倫敦貝果博物館（網美打卡）</div><div class="shi-d">白色簡約工業風空間，08:00 直衝幾乎沒人超好拍</div><div class="shi-loc">📍 東北部 D4</div><div class="shi-hrs">⏰ 08:00–18:00</div></div></div>
+</div>
+</div>
+<!-- ══ MAP ══ -->
+<div class="pg" id="pg-mp">
+<div class="map-cont">
+<h3>🗺️ 濟州島行程景點地圖</h3>
+<p style="font-size:11px;color:var(--stone);margin-bottom:10px">點選景點標記查看詳情</p>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+<button class="map-day-btn on" data-day="all" onclick="mapFilter('all',this)">🗺️ 全覽</button>
+<button class="map-day-btn" data-day="d1" onclick="mapFilter('d1',this)">🟠 D1</button>
+<button class="map-day-btn" data-day="d2" onclick="mapFilter('d2',this)">🟡 D2</button>
+<button class="map-day-btn" data-day="d3" onclick="mapFilter('d3',this)">🟢 D3</button>
+<button class="map-day-btn" data-day="d4" onclick="mapFilter('d4',this)">🔵 D4</button>
+</div>
+<div style="position:relative;width:100%;padding-bottom:62.5%;border-radius:10px;overflow:hidden;border:1px solid #cde;background:#e8f4f8">
+<canvas id="jejuCanvas" style="position:absolute;top:0;left:0;width:100%;height:100%;cursor:crosshair;display:block"></canvas>
+<div id="mapTooltip" style="display:none;position:absolute;background:white;border-radius:8px;padding:8px 12px;box-shadow:0 2px 12px rgba(0,0,0,.2);pointer-events:none;font-size:12px;max-width:180px;z-index:10"></div>
+</div>
+<div id="map-day-note" style="margin-top:8px;font-size:11px;color:var(--stone)">📍 全部景點</div>
+<!-- Naver Map Links -->
+<div style="margin-top:14px">
+<h4 style="font-size:12px;font-weight:700;color:var(--stone);margin-bottom:10px;letter-spacing:.5px">📍 Naver Map 快速連結</h4>
+<div style="font-size:11px;font-weight:700;color:#FF6B35;margin:8px 0 4px">🟠 Day 1 — 涯月・翰林</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px">
+<a class="mapb" href="https://naver.me/539lBDK6" target="_blank">♨️ 君悅汗蒸幕</a>
+<a class="mapb" href="https://naver.me/F5sDF38a" target="_blank">🌸 満多楼香水</a>
+<a class="mapb" href="https://naver.me/FRoLWalT" target="_blank">🥜 花生小吊飾</a>
+<a class="mapb" href="https://naver.me/FM9c65t5" target="_blank">🐴 梨湖燈塔</a>
+<a class="mapb" href="https://naver.me/FM9c6rhe" target="_blank">🍜 姊妹麵條</a>
+<a class="mapb" href="https://naver.me/x0OUhjQ9" target="_blank">🏨 涯月殘香住宿</a>
+<a class="mapb" href="https://naver.me/FgEHv1QQ" target="_blank">🪨 翰林公園</a>
+<a class="mapb" href="https://naver.me/FnsmieK6" target="_blank">🎀 Taenggeul</a>
+<a class="mapb" href="https://naver.me/FJOb6KWv" target="_blank">☀️ 해지개夕陽</a>
+<a class="mapb" href="https://naver.me/xQJeNQPn" target="_blank">🔥 Flowave落火</a>
+</div>
+<div style="font-size:11px;font-weight:700;color:#C49A00;margin:8px 0 4px">🟡 Day 2 — 西南・西歸浦</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px">
+<a class="mapb" href="https://naver.me/GsBjO1HM" target="_blank">🏎️ 9.81 Park</a>
+<a class="mapb" href="https://naver.me/x1uVgwmV" target="_blank">🍱 제주당</a>
+<a class="mapb" href="https://naver.me/Ghwb8d89" target="_blank">✏️ 蠟筆小新</a>
+<a class="mapb" href="https://naver.me/xfb5Rqv9" target="_blank">🍵 雪綠茶</a>
+<a class="mapb" href="https://naver.me/IDkF1eWY" target="_blank">🎀 Hello Kitty</a>
+<a class="mapb" href="https://naver.me/FYr3aoOt" target="_blank">🌸 山茶花之丘</a>
+<a class="mapb" href="https://naver.me/xeFAjdlD" target="_blank">🪨 大浦柱狀節理</a>
+<a class="mapb" href="https://naver.me/5B0cvyzh" target="_blank">🎆 새연교新緣橋</a>
+<a class="mapb" href="https://naver.me/I5w5c2qY" target="_blank">💦 天地淵瀑布</a>
+<a class="mapb" href="https://naver.me/GrgmqOVl" target="_blank">🥩 Hwago黑豬</a>
+<a class="mapb" href="https://naver.me/GzdE1W8n" target="_blank">🏨 西歸浦住宿</a>
+</div>
+<div style="font-size:11px;font-weight:700;color:#22A870;margin:8px 0 4px">🟢 Day 3 — 城山・牛島</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px">
+<a class="mapb" href="https://naver.me/xCjBiOBX" target="_blank">🛥️ 城山港渡輪</a>
+<a class="mapb" href="https://naver.me/IMZyp1rW" target="_blank">🐄 牛島</a>
+<a class="mapb" href="https://naver.me/GB3FlwDW" target="_blank">⛰️ 城山日出峰</a>
+<a class="mapb" href="https://naver.me/Ghwb8cW7" target="_blank">☕ Orrrn咖啡</a>
+<a class="mapb" href="https://naver.me/FgEHvuTJ" target="_blank">🥩 熱情豚</a>
+<a class="mapb" href="https://naver.me/FSvwO0uW" target="_blank">🏨 Ojorok住宿</a>
+</div>
+<div style="font-size:11px;font-weight:700;color:#1890C0;margin:8px 0 4px">🔵 Day 4 — 濟州市・北岸</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px">
+<a class="mapb" href="https://naver.me/xIFe2OUo" target="_blank">🥯 倫敦貝果</a>
+<a class="mapb" href="https://naver.me/FOR9hwab" target="_blank">🎨 Object Jeju</a>
+<a class="mapb" href="https://naver.me/Gqf8sa1P" target="_blank">🌸 Winniseu香水（🚶 → 咸德海灘步行約 10 分鐘）</a>
+<a class="mapb" href="https://naver.me/FqIWHjo8" target="_blank">🌊 咸德海水浴場</a>
+<a class="mapb" href="https://naver.me/G7NVDhYR" target="_blank">🌅 Hugely Jeju</a>
+<a class="mapb" href="https://naver.me/FAA2QiWF" target="_blank">🛍️ Merci Jeju</a>
+<a class="mapb" href="https://naver.me/xYN4T1Sz" target="_blank">🏪 東門市場</a>
+<a class="mapb" href="https://naver.me/GCJvueDz" target="_blank">🏨 Ventimo住宿</a>
+<a class="mapb" href="https://naver.me/G7NVDRPQ" target="_blank">🐾 Snoopy Garden</a>
+<a class="mapb" href="https://naver.me/x9VBcei0" target="_blank">🐻 Haribo</a>
+</div>
+<div style="font-size:11px;font-weight:700;color:var(--stone);margin:8px 0 4px">✈️ 其他</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px">
+<a class="mapb" href="https://naver.me/FFqGi9VG" target="_blank">✈️ 濟州機場</a>
+<a class="mapb" href="https://naver.me/G8fstFai" target="_blank">🌋 漢拿山</a>
+<a class="mapb" href="https://naver.me/GFsBeJrn" target="_blank">🚶 漢潭散步路</a>
+</div>
+</div>
+</div>
+<div class="map-leg">
+<div class="ml"><div class="ml-dot" style="background:#E8621A"></div>D1 涯月/翰林</div>
+<div class="ml"><div class="ml-dot" style="background:#D4891A"></div>D2 西歸浦</div>
+<div class="ml"><div class="ml-dot" style="background:#2A9D70"></div>D3 城山/牛島</div>
+<div class="ml"><div class="ml-dot" style="background:#1A9AB0"></div>D4 濟州市區</div>
+</div>
+<div class="stit">📍 快速導航景點（含營業時間）</div>
+<div class="stit">📍 快速導航景點（含營業時間）</div>
+<div class="spot-grid">
+<!-- D1 -->
+<div class="spot"><div class="spot-ic">♨️</div><div>
+<div class="spot-nm">君悅汗蒸幕</div>
+<div class="spot-day">D1 早</div>
+<div class="spot-hrs">⏰ 06:00–22:00</div>
+<a class="mapb" href="https://naver.me/539lBDK6" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🌸</div><div>
+<div class="spot-nm">満多楼 香水</div>
+<div class="spot-day">D1 早</div>
+<div class="spot-hrs">⏰ 10:00–21:00</div>
+<a class="mapb" href="https://naver.me/F5sDF38a" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🥜</div><div>
+<div class="spot-nm">花生小吊飾</div>
+<div class="spot-day">D1 早</div>
+<div class="spot-hrs">⏰ 10:00–21:00</div>
+<a class="mapb" href="https://naver.me/FRoLWalT" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🐴</div><div>
+<div class="spot-nm">梨湖燈塔 + 姊妹麵條</div>
+<div class="spot-day">D1 上午</div>
+<div class="spot-hrs">⏰ 姊妹麵條 08:00–15:00 ⚠️</div>
+<a class="mapb" href="https://naver.me/FM9c65t5" target="_blank">📍 燈塔</a>
+<a class="mapb" href="https://naver.me/FM9c6rhe" target="_blank">📍 麵條</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🏨</div><div>
+<div class="spot-nm">涯月殘香 住宿D1</div>
+<div class="spot-day">D1 下午 Check-in</div>
+<div class="spot-hrs">4人房 ✓</div>
+<a class="mapb" href="https://naver.me/x0OUhjQ9" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🪨</div><div>
+<div class="spot-nm">翰林公園</div>
+<div class="spot-day">D1 下午</div>
+<div class="spot-hrs">⏰ 08:30–18:00（夏，最終入場17:30）</div>
+<a class="mapb" href="https://naver.me/FgEHv1QQ" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🎀</div><div>
+<div class="spot-nm">Taenggeul + 漢潭夕陽</div>
+<div class="spot-day">D1 傍晚</div>
+<div class="spot-hrs">⏰ 10:00–18:00 ⚠️ 先進店</div>
+<a class="mapb" href="https://naver.me/FnsmieK6" target="_blank">📍 Taenggeul</a>
+<a class="mapb" href="https://naver.me/GFsBeJrn" target="_blank">📍 漢潭</a>
+</div></div>
+<div class="spot"><div class="spot-ic">☀️</div><div>
+<div class="spot-nm">해지개 夕陽咖啡</div>
+<div class="spot-day">D1 傍晚</div>
+<div class="spot-hrs">⏰ 約 10:00–21:00</div>
+<a class="mapb" href="https://naver.me/FJOb6KWv" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🔥</div><div>
+<div class="spot-nm">Flowave 落火</div>
+<div class="spot-day">D1 晚</div>
+<div class="spot-hrs">⏰ 09:00–22:00｜落火約19:30</div>
+<a class="mapb" href="https://naver.me/xQJeNQPn" target="_blank">📍 Naver</a>
+</div></div>
+<!-- D2 -->
+<div class="spot"><div class="spot-ic">🏎️</div><div>
+<div class="spot-nm">9.81 Park</div>
+<div class="spot-day">D2 早</div>
+<div class="spot-hrs">⏰ 09:30–18:00（需Klook預購）</div>
+<a class="mapb" href="https://naver.me/GsBjO1HM" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🍱</div><div>
+<div class="spot-nm">제주당 濟州堂</div>
+<div class="spot-day">D2 午餐</div>
+<div class="spot-hrs">⏰ 11:00–15:00</div>
+<a class="mapb" href="https://naver.me/x1uVgwmV" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">✏️</div><div>
+<div class="spot-nm">蠟筆小新快閃</div>
+<div class="spot-day">D2 下午</div>
+<div class="spot-hrs">⏰ 出發前確認開放</div>
+<a class="mapb" href="https://naver.me/Ghwb8d89" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🍵</div><div>
+<div class="spot-nm">雪綠茶博物館</div>
+<div class="spot-day">D2 下午</div>
+<div class="spot-hrs">⏰ 09:00–18:00</div>
+<a class="mapb" href="https://naver.me/xfb5Rqv9" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🎀</div><div>
+<div class="spot-nm">Hello Kitty Island</div>
+<div class="spot-day">D2 下午</div>
+<div class="spot-hrs">⏰ 09:00–18:00</div>
+<a class="mapb" href="https://naver.me/IDkF1eWY" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🌸</div><div>
+<div class="spot-nm">山茶花之丘</div>
+<div class="spot-day">D2 下午</div>
+<div class="spot-hrs">⏰ 08:30–19:00（夏）</div>
+<a class="mapb" href="https://naver.me/FYr3aoOt" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🪨</div><div>
+<div class="spot-nm">大浦柱狀節理帶</div>
+<div class="spot-day">D2 傍晚</div>
+<div class="spot-hrs">⏰ 09:00–18:00</div>
+<a class="mapb" href="https://naver.me/xeFAjdlD" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🎆</div><div>
+<div class="spot-nm">새연교 新緣橋煙火</div>
+<div class="spot-day">D2 晚（週六✓）</div>
+<div class="spot-hrs">⏰ 每週五六 19:00</div>
+<a class="mapb" href="https://naver.me/5B0cvyzh" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">💦</div><div>
+<div class="spot-nm">天地淵瀑布</div>
+<div class="spot-day">D2 晚</div>
+<div class="spot-hrs">⏰ 09:00–22:00（入場至21:40）</div>
+<a class="mapb" href="https://naver.me/I5w5c2qY" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🥩</div><div>
+<div class="spot-nm">Hwago 黑豬</div>
+<div class="spot-day">D2 晚餐</div>
+<div class="spot-hrs">⏰ 約 17:00–22:00</div>
+<a class="mapb" href="https://naver.me/GrgmqOVl" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🏨</div><div>
+<div class="spot-nm">Fine Hotel 住宿D2</div>
+<div class="spot-day">D2 Check-in</div>
+<div class="spot-hrs">2人房 ✓</div>
+<a class="mapb" href="https://naver.me/GzdE1W8n" target="_blank">📍 Naver</a>
+</div></div>
+<!-- D3 -->
+<div class="spot"><div class="spot-ic">🛥️</div><div>
+<div class="spot-nm">城山港 牛島渡輪</div>
+<div class="spot-day">D3 早（08:30出發）</div>
+<div class="spot-hrs">⏰ 08:00–18:00 每30分｜船程15分</div>
+<a class="mapb" href="https://naver.me/xCjBiOBX" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🐄</div><div>
+<div class="spot-nm">牛島</div>
+<div class="spot-day">D3 上午</div>
+<div class="spot-hrs">⏰ 島上商店 09:00–18:00</div>
+<a class="mapb" href="https://naver.me/IMZyp1rW" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">⛰️</div><div>
+<div class="spot-nm">城山日出峰</div>
+<div class="spot-day">D3 下午</div>
+<div class="spot-hrs">⏰ 07:00–20:00（夏）</div>
+<a class="mapb" href="https://naver.me/GB3FlwDW" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">☕</div><div>
+<div class="spot-nm">Orrrn 咖啡廳</div>
+<div class="spot-day">D3 傍晚</div>
+<div class="spot-hrs">⏰ 09:00–19:00</div>
+<a class="mapb" href="https://naver.me/Ghwb8cW7" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🥩</div><div>
+<div class="spot-nm">熱情豚 城山</div>
+<div class="spot-day">D3 晚餐</div>
+<div class="spot-hrs">⏰ 約 12:00–21:00</div>
+<a class="mapb" href="https://naver.me/FgEHvuTJ" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🏨</div><div>
+<div class="spot-nm">Ojorok 住宿D3</div>
+<div class="spot-day">D3 Check-in</div>
+<div class="spot-hrs">4人房 ✓</div>
+<a class="mapb" href="https://naver.me/FSvwO0uW" target="_blank">📍 Naver</a>
+</div></div>
+<!-- D4 -->
+<div class="spot"><div class="spot-ic">🥯</div><div>
+<div class="spot-nm">倫敦貝果博物館</div>
+<div class="spot-day">D4 早（09:00抵達）</div>
+<div class="spot-hrs">⏰ 08:00–18:00｜Catch Table排號</div>
+<a class="mapb" href="https://naver.me/xIFe2OUo" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🎨</div><div>
+<div class="spot-nm">Object Jeju</div>
+<div class="spot-day">D4 上午</div>
+<div class="spot-hrs">⏰ 10:00–19:00</div>
+<a class="mapb" href="https://naver.me/FOR9hwab" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🌸</div><div>
+<div class="spot-nm">Winniseu 香水</div>
+<div class="spot-day">D4 上午</div>
+<div class="spot-hrs">⏰ 10:00–19:00</div>
+<a class="mapb" href="https://naver.me/Gqf8sa1P" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🌊</div><div>
+<div class="spot-nm">咸德海水浴場</div>
+<div class="spot-day">D4 上午</div>
+<div class="spot-hrs">⏰ 全天（安全員 07:00–19:00）</div>
+<a class="mapb" href="https://naver.me/FqIWHjo8" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🌅</div><div>
+<div class="spot-nm">Hugely Jeju 夕陽</div>
+<div class="spot-day">D4 傍晚</div>
+<div class="spot-hrs">⏰ 10:00–21:00</div>
+<a class="mapb" href="https://naver.me/G7NVDhYR" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🛍️</div><div>
+<div class="spot-nm">Merci Jeju</div>
+<div class="spot-day">D4 傍晚</div>
+<div class="spot-hrs">⏰ 10:00–21:00</div>
+<a class="mapb" href="https://naver.me/FAA2QiWF" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🏪</div><div>
+<div class="spot-nm">東門傳統市場</div>
+<div class="spot-day">D4 晚</div>
+<div class="spot-hrs">⏰ 07:00–22:00（夜市至24:00）</div>
+<a class="mapb" href="https://naver.me/xYN4T1Sz" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🏨</div><div>
+<div class="spot-nm">Ventimo 住宿D4</div>
+<div class="spot-day">D4 Check-in</div>
+<div class="spot-hrs">4人房 ✓</div>
+<a class="mapb" href="https://naver.me/GCJvueDz" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🐾</div><div>
+<div class="spot-nm">Snoopy Garden</div>
+<div class="spot-day">D4 Optional</div>
+<div class="spot-hrs">⏰ 09:00–18:00（最終入場17:00）</div>
+<a class="mapb" href="https://naver.me/G7NVDRPQ" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🐻</div><div>
+<div class="spot-nm">Haribo 快樂世界</div>
+<div class="spot-day">D4 Optional</div>
+<div class="spot-hrs">⏰ 09:00–18:00</div>
+<a class="mapb" href="https://naver.me/x9VBcei0" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🥩</div><div>
+<div class="spot-nm">熟成도 晚餐</div>
+<div class="spot-day">D1 晚餐選項</div>
+<div class="spot-hrs">⏰ 17:00–22:00｜旺季需預約</div>
+<a class="mapb" href="https://map.naver.com/p/search/숙성도+애월점" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🐟</div><div>
+<div class="spot-nm">D4 午餐</div>
+<div class="spot-day">D4 午餐</div>
+<div class="spot-hrs">白帶魚/고기국수｜咸德周邊</div>
+<a class="mapb" href="https://map.naver.com/p/search/함덕+갈치+맛집" target="_blank">📍 Naver</a>
+</div></div>
+<div class="spot"><div class="spot-ic">🍽️</div><div>
+<div class="spot-nm">東門市場 晚餐</div>
+<div class="spot-day">D4 晚餐</div>
+<div class="spot-hrs">⏰ 東門市場周邊</div>
+<a class="mapb" href="https://naver.me/xYN4T1Sz" target="_blank">📍 Naver</a>
+</div></div>
+</div>
+</div>
+<!-- ══════════ ACCOUNTING PAGE ══════════ -->
+
+<!-- ══════════ EXCHANGE PAGE ══════════ -->
+
+<!-- ══════════ BUYLIST PAGE ══════════ -->
+
+<!-- ══════════ CLOUD PAGE ══════════ -->
+
+<script>
+// ── NAV ──
+function gp(id){
+  document.querySelectorAll('.pg').forEach(function(p){p.classList.remove('on');});
+  document.querySelectorAll('.nt').forEach(function(t){t.classList.remove('active');});
+  document.getElementById('pg-'+id).classList.add('on');
+  var ids=['ov','it','wx','pk','sh','mp'];
+  document.querySelectorAll('.nt')[ids.indexOf(id)].classList.add('active');
+  if(id==='mp'){ setTimeout(function(){ if(typeof window.initMap==='function') window.initMap(); },100); }
+}
+function sd(n){
+  document.querySelectorAll('.db').forEach(function(b,i){b.classList.toggle('on',i===n);});
+  document.querySelectorAll('.dp').forEach(function(p,i){p.classList.toggle('on',i===n);});
+}
+function ss(t){
+  document.querySelectorAll('.sht').forEach(function(b,i){b.classList.toggle('on',['buy','eat','see'][i]===t);});
+  ['ss-buy','ss-eat','ss-see'].forEach(function(id){document.getElementById(id).classList.remove('on');});
+  document.getElementById('ss-'+t).classList.add('on');
+}
+function upk(){
+  var cbs=document.querySelectorAll('#pkGrid input[type=checkbox]');
+  var done=0;
+  cbs.forEach(function(cb){
+    if(cb.checked)done++;
+    var lbl=cb.nextElementSibling;
+    if(lbl)lbl.classList.toggle('done',cb.checked);
+  });
+  var pct=cbs.length?Math.round(done/cbs.length*100):0;
+  var bar=document.getElementById('pkBar');
+  var lbl=document.getElementById('pkLbl');
+  if(bar)bar.style.width=pct+'%';
+  if(lbl)lbl.textContent=done+' / '+cbs.length+' 件已確認';
+  document.querySelectorAll('.todo-item input[type=checkbox]').forEach(function(cb){
+    var lbl=cb.nextElementSibling;
+    if(lbl)lbl.classList.toggle('done',cb.checked);
+  });
+  save();
+}
+function save(){
+  var all={};
+  document.querySelectorAll('input[type=checkbox]').forEach(function(cb){if(cb.id)all[cb.id]=cb.checked;});
+  try{localStorage.setItem('jeju25',JSON.stringify(all));}catch(e){}
+}
+function load(){
+  try{
+    var d=localStorage.getItem('jeju25');
+    if(!d)return;
+    var all=JSON.parse(d);
+    Object.keys(all).forEach(function(id){
+      var el=document.getElementById(id);
+      if(el){el.checked=all[id];var lbl=el.nextElementSibling;if(lbl)lbl.classList.toggle('done',all[id]);}
+    });
+    upk();
+  }catch(e){}
+}
+function filterMap(d,b){if(typeof window.mapFilter==='function')window.mapFilter(d,b);}
+load();
+</script>
+<script>
+// ── PACK (行李清單) ──
+function addPackItem(){
+  var inp=document.getElementById('pkNewItem');
+  if(!inp||!inp.value.trim()) return;
+  var li=document.createElement('li');
+  li.className='pack-item custom-item';
+  var cb=document.createElement('input');
+  cb.type='checkbox'; cb.onchange=upk;
+  var lbl=document.createElement('label');
+  lbl.textContent=inp.value.trim();
+  var btn=document.createElement('button');
+  btn.textContent='✕'; btn.className='del-btn';
+  btn.onclick=function(){li.remove(); upk();};
+  li.appendChild(cb); li.appendChild(lbl); li.appendChild(btn);
+  var grid=document.getElementById('pkGrid');
+  if(grid) grid.appendChild(li);
+  inp.value=''; upk();
+}
+function delPackItem(btn){ btn.closest('li').remove(); upk(); }
+function upk(){
+  var cbs=document.querySelectorAll('#pkGrid input[type=checkbox]');
+  var done=0;
+  cbs.forEach(function(cb){
+    if(cb.checked) done++;
+    var lbl=cb.nextElementSibling;
+    if(lbl) lbl.classList.toggle('done',cb.checked);
+  });
+  var pct=cbs.length?Math.round(done/cbs.length*100):0;
+  var bar=document.getElementById('pkBar');
+  var lbl=document.getElementById('pkLbl');
+  if(bar) bar.style.width=pct+'%';
+  if(lbl) lbl.textContent=done+' / '+cbs.length+' 件已確認';
+  document.querySelectorAll('.todo-item input[type=checkbox]').forEach(function(cb){
+    var l=cb.nextElementSibling; if(l) l.classList.toggle('done',cb.checked);
+  });
+}
+// ── SHOP TAB FILTER ──
+function ss(t){
+  document.querySelectorAll('.sht').forEach(function(b,i){
+    b.classList.toggle('on',['buy','eat','see'][i]===t);
+  });
+  ['ss-buy','ss-eat','ss-see'].forEach(function(id){
+    var el=document.getElementById(id);
+    if(el) el.classList.remove('on');
+  });
+  var el=document.getElementById('ss-'+t);
+  if(el) el.classList.add('on');
+}
+</script>
+<script>
+// ── CANVAS MAP ──
+(function(){
+
+// D1 correct order: 翰林→君悅→梨湖→満多楼→花生小吊飾→涯月殘香→Taenggeul→해지개→Flowave
+// D2 correct order: 9.81→제주당→蠟筆小新→雪綠茶→HelloKitty→山茶花→大浦節理→新緣橋→天地淵→住宿
+// D3 correct order: 城山港→日出峰→Orrrn→熱情豚→Ojorok
+// D4 correct order: 倫敦貝果→Object→Winniseu→咸德→Hugely→Merci→東門→Ventimo
+
+var SPOTS = [
+  // D1 - Orange
+  {n:"君悅汗蒸幕",   s:"回血補眠 D1 ⏰06:00-22:00",        d:"d1", lt:33.4854, lg:126.48155, em:"♨️"},
+  {n:"満多楼香水",   s:"蓮洞香水 D1",                        d:"d1", lt:33.48595, lg:126.48584, em:"🌸"},
+  {n:"花生小吊飾",   s:"소랑스런 蓮洞 D1",                   d:"d1", lt:33.4862, lg:126.48944, em:"🥜"},
+  {n:"梨湖燈塔",     s:"姊妹麵條 D1 ⏰08:00-15:00",         d:"d1", lt:33.49866, lg:126.4588, em:"🐴"},
+  {n:"涯月殘香住宿", s:"住宿 D1 4人房 Aewol Janhyang",      d:"d1", lt:33.44737, lg:126.33785, em:"🏨"},
+  {n:"翰林公園",     s:"石頭爺爺 D1 ⏰08:30-18:00",         d:"d1", lt:33.38962, lg:126.23929, em:"🪨"},
+  {n:"Taenggeul",   s:"漢潭 Hello Kitty D1 ⏰10:00-18:00", d:"d1", lt:33.46573, lg:126.32002, em:"🎀"},
+  {n:"해지개夕陽",   s:"漢潭咖啡 D1",                        d:"d1", lt:33.46422, lg:126.30896, em:"☀️"},
+  {n:"熟成도晚餐",   s:"D1 晚餐 숙성도/辣白帶魚",             d:"d1", lt:33.4620, lg:126.3180, em:"🥩"},
+  {n:"Flowave落火",  s:"D1 落火約19:30-20:00",              d:"d1", lt:33.41357, lg:126.28259, em:"🔥"},
+  // D2 - Amber
+  {n:"9.81 Park",   s:"D2 賽車 ⏰09:30 需Klook",            d:"d2", lt:33.39064, lg:126.36634, em:"🏎️"},
+  {n:"제주당",       s:"D2 午餐 濟州堂",                      d:"d2", lt:33.35385, lg:126.35525, em:"🍱"},
+  {n:"蠟筆小新",     s:"D2 確認開放",                         d:"d2", lt:33.331, lg:126.2049, em:"✏️"},
+  {n:"雪綠茶",       s:"D2 ⏰09:00-18:00",                  d:"d2", lt:33.30599, lg:126.28942, em:"🍵"},
+  {n:"Hello Kitty", s:"D2 ⏰09:00-18:00",                  d:"d2", lt:33.29028, lg:126.35207, em:"🎀"},
+  {n:"山茶花之丘",   s:"D2 ⏰08:30-19:00",                  d:"d2", lt:33.29006, lg:126.3684, em:"🌸"},
+  {n:"大浦柱狀節理", s:"D2 ⏰09:00-18:00",                  d:"d2", lt:33.23691, lg:126.42543, em:"🪨"},
+  {n:"새연교新緣橋", s:"D2 週五六 19:00",                     d:"d2", lt:33.23754, lg:126.55977, em:"🎆"},
+  {n:"天地淵瀑布",   s:"D2 夜遊",                             d:"d2", lt:33.24705, lg:126.55433, em:"💦"},
+  {n:"Hwago晚餐",   s:"D2 晚餐 Hwago黑豬/白帶魚",             d:"d2", lt:33.2609, lg:126.578, em:"🥩"},
+  {n:"西歸浦住宿",   s:"住宿 D2 2人房 Fine Hotel",            d:"d2", lt:33.24034, lg:126.56512, em:"🏨"},
+  // D3 - Green
+  {n:"城山港渡輪",   s:"D3 渡輪船程15分 ⏰08:00-18:00",       d:"d3", lt:33.49425, lg:126.94989, em:"🛥️"},
+  {n:"牛島",         s:"D3 漢拿山炒飯・花生冰淇淋",            d:"d3", lt:33.46039, lg:126.93841, em:"🐄"},
+  {n:"城山日出峰",   s:"D3 世界遺產 ⏰07:00-20:00",           d:"d3", lt:33.45867, lg:126.9428, em:"⛰️"},
+  {n:"Orrrn咖啡",   s:"D3 傍晚建築美學",                      d:"d3", lt:33.47181, lg:126.9158, em:"☕"},
+  {n:"熱情豚晚餐",   s:"D3 晚餐 城山",                         d:"d3", lt:33.437, lg:126.9193, em:"🥩"},
+  {n:"Ojorok住宿",   s:"住宿 D3 4人房",                       d:"d3", lt:33.44050, lg:126.92180, em:"🏨"},
+  // D4 - Blue
+  {n:"倫敦貝果",     s:"D4 ⏰08:00-18:00 Catch Table",       d:"d4", lt:33.5536, lg:126.71558, em:"🥯"},
+  {n:"Object Jeju", s:"D4 燙布貼 步行5分",                    d:"d4", lt:33.55357, lg:126.71564, em:"🎨"},
+  {n:"Winniseu香水", s:"D4 開車10分",                         d:"d4", lt:33.53963, lg:126.6703, em:"🌸"},
+  {n:"咸德海水浴場", s:"D4 全天 日光浴爺爺",                   d:"d4", lt:33.54328, lg:126.67182, em:"🌊"},
+  {n:"D4午餐",       s:"D4 午餐 白帶魚/고기국수",              d:"d4", lt:33.541, lg:126.67, em:"🐟"},
+  {n:"Hugely Jeju", s:"D4 夕陽橘子冰",                        d:"d4", lt:33.51612, lg:126.51393, em:"🌅"},
+  {n:"Merci Jeju",  s:"D4 選物",                              d:"d4", lt:33.5148, lg:126.51292, em:"🛍️"},
+  {n:"東門市場",     s:"D4 伴手禮 舞劍爺爺",                   d:"d4", lt:33.51504, lg:126.52828, em:"🏪"},
+  {n:"東門晚餐",     s:"D4 晚餐 東門市場周邊",                  d:"d4", lt:33.51504, lg:126.529, em:"🍽️"},
+  {n:"Ventimo住宿",  s:"住宿 D4 4人房",                       d:"d4", lt:33.49347, lg:126.49377, em:"🏨"},
+  {n:"Snoopy Garden",s:"Optional D4 구좌읍 송당리",           d:"d4", lt:33.44422, lg:126.77832, em:"🐾"},
+  {n:"Haribo",       s:"Optional D4 오등동 613",              d:"d4", lt:33.47402, lg:126.52869, em:"🐻"},
+];
+
+var ROUTES = {
+  d1:["君悅汗蒸幕","満多楼香水","花生小吊飾","梨湖燈塔","涯月殘香住宿","翰林公園","Taenggeul","Flowave落火"],
+  d2:["9.81 Park","제주당","蠟筆小新","雪綠茶","Hello Kitty","山茶花之丘","大浦柱狀節理","새연교新緣橋","天地淵瀑布","Hwago晚餐","西歸浦住宿"],
+  d3:["城山港渡輪","牛島","城山日出峰","Orrrn咖啡","熱情豚晚餐","Ojorok住宿"],
+  d4:["倫敦貝果","Object Jeju","Winniseu香水（🚶 → 咸德海灘步行約 10 分鐘）","咸德海水浴場","Hugely Jeju","Merci Jeju","東門市場","Ventimo住宿"]
+};
+
+var COLORS = {d1:"#FF6B35",d2:"#C49A00",d3:"#22A870",d4:"#1890C0"};
+var NOTES  = {
+  all:"📍 全部景點 — 點擊標記查看詳情",
+  d1: "📍 D1：君悅汗蒸→満多楼→花生小吊飾→梨湖→涯月住宿→翰林公園→Taenggeul→晚餐→Flowave",
+  d2: "📍 D2：9.81→제주당→蠟筆→雪綠茶→Kitty→山茶花→柱狀節理→新緣橋→天地淵→晚餐→住宿",
+  d3: "📍 D3：城山港→牛島→城山日出峰→Orrrn→晚餐→Ojorok住宿",
+  d4: "📍 D4：倫敦貝果→Object→Winniseu→咸德→午餐→Hugely→東門晚餐→Ventimo住宿"
+};
+
+var ZOOM=10, TS=256;
+var DPR = Math.max(window.devicePixelRatio || 1, 2);
+var CW=800, CH=500;
+var CX_LAT=33.35, CX_LNG=126.52;
+
+function lx(lng,z){ return (lng+180)/360*Math.pow(2,z); }
+function ly(lat,z){ var s=Math.sin(lat*Math.PI/180); return (1-Math.log((1+s)/(1-s))/(2*Math.PI))/2*Math.pow(2,z); }
+
+var canvas, ctx, tiles=[], activeDay='all', tilesDone=0, tilesTotal=0, offX, offY;
+
+function init(){
+  canvas = document.getElementById('jejuCanvas');
+  if(!canvas) return;
+  var rect = canvas.getBoundingClientRect();
+  CW = Math.max(rect.width || canvas.offsetWidth || 800, 100);
+  CH = Math.max(rect.height || canvas.offsetHeight || 500, 100);
+  canvas.width  = CW * DPR;
+  canvas.height = CH * DPR;
+  ctx = canvas.getContext('2d');
+  ctx.scale(DPR, DPR);
+
+  var cx_tx = lx(CX_LNG,ZOOM), cx_ty = ly(CX_LAT,ZOOM);
+  // Responsive: zoom=9 on mobile (<500px), zoom=10 on desktop
+  if(CW < 500){ ZOOM=9; CX_LAT=33.33; CX_LNG=126.56; }
+  else { ZOOM=10; CX_LAT=33.35; CX_LNG=126.52; }
+  offX = lx(CX_LNG,ZOOM) - CW/(2*TS);
+  offY = ly(CX_LAT,ZOOM) - CH/(2*TS);
+
+  loadTiles();
+  canvas.addEventListener('mousemove', onHover);
+  canvas.addEventListener('click', onClick);
+  canvas.addEventListener('mouseleave', function(){ hideTooltip(); });
+}
+
+function loadTiles(){
+  var tx0=Math.floor(offX), ty0=Math.floor(offY);
+  var tx1=Math.ceil(offX+CW/TS), ty1=Math.ceil(offY+CH/TS);
+  tiles=[]; tilesDone=0; tilesTotal=0;
+  for(var tx=tx0;tx<=tx1;tx++){
+    for(var ty=ty0;ty<=ty1;ty++){
+      (function(tx,ty){
+        tilesTotal++;
+        var img=new Image();
+        img.crossOrigin='anonymous';
+        img.onload=function(){ tilesDone++; tiles.push({img:img,tx:tx,ty:ty}); if(tilesDone>=tilesTotal) draw(); };
+        img.onerror=function(){ tilesDone++; if(tilesDone>=tilesTotal) draw(); };
+        var sub=['a','b','c'][Math.abs(tx+ty)%3];
+        img.src='https://'+sub+'.tile.openstreetmap.org/'+ZOOM+'/'+tx+'/'+ty+'.png';
+      })(tx,ty);
+    }
+  }
+  setTimeout(function(){ if(tilesDone<tilesTotal){tilesDone=tilesTotal; draw();} }, 4000);
+  draw(); // draw immediately with markers even without tiles
+}
+
+function sc(lat,lng){ // spot to canvas coords
+  return { x:(lx(lng,ZOOM)-offX)*TS, y:(ly(lat,ZOOM)-offY)*TS };
+}
+
+function draw(){
+  if(!ctx) return;
+  ctx.fillStyle='#cce8f4'; ctx.fillRect(0,0,CW,CH);
+  tiles.forEach(function(t){
+    var px=(t.tx-offX)*TS, py=(t.ty-offY)*TS;
+    try{ ctx.drawImage(t.img,px,py,TS,TS); }catch(e){}
+  });
+  drawRoutes();
+  SPOTS.forEach(function(s){
+    if(activeDay!=='all'&&s.d!==activeDay) return;
+    var p=sc(s.lt,s.lg);
+    drawMarker(p.x,p.y,s);
+  });
+  // Draw airport
+  drawAirport();
+}
+
+function drawAirport(){
+  var p = sc(33.5113, 126.4926);
+  var x=p.x, y=p.y;
+  ctx.fillStyle='#334466';
+  ctx.beginPath();
+  ctx.roundRect ? ctx.roundRect(x-14,y-9,28,17,3) : (function(){ctx.rect(x-14,y-9,28,17);})();
+  ctx.fill();
+  ctx.font='bold 11px sans-serif';
+  ctx.fillStyle='white';
+  ctx.textAlign='center';
+  ctx.textBaseline='middle';
+  ctx.fillText('✈',x,y);
+  ctx.font='bold 8px sans-serif';
+  ctx.fillStyle='#334466';
+  ctx.textBaseline='top';
+  ctx.fillText('CJU',x,y+10);
+}
+
+function drawRoutes(){
+  var nm={};
+  SPOTS.forEach(function(s){nm[s.n]=s;});
+  Object.keys(ROUTES).forEach(function(day){
+    if(activeDay!=='all'&&activeDay!==day) return;
+    var pts=ROUTES[day].map(function(n){return nm[n];}).filter(Boolean);
+    if(pts.length<2) return;
+    ctx.beginPath();
+    ctx.strokeStyle=COLORS[day]; ctx.lineWidth=2;
+    ctx.globalAlpha=0.55; ctx.setLineDash([7,4]);
+    var p0=sc(pts[0].lt,pts[0].lg);
+    ctx.moveTo(p0.x,p0.y);
+    for(var i=1;i<pts.length;i++){
+      var p=sc(pts[i].lt,pts[i].lg); ctx.lineTo(p.x,p.y);
+    }
+    ctx.stroke();
+    ctx.globalAlpha=1; ctx.setLineDash([]);
+  });
+}
+
+function drawMarker(x,y,s){
+  var col=COLORS[s.d]||'#888';
+  // Shadow glow
+  ctx.beginPath(); ctx.arc(x,y,14,0,Math.PI*2);
+  ctx.fillStyle=col+'28'; ctx.fill();
+  // Circle
+  ctx.beginPath(); ctx.arc(x,y,10,0,Math.PI*2);
+  ctx.fillStyle=col; ctx.fill();
+  ctx.strokeStyle='white'; ctx.lineWidth=2.5; ctx.stroke();
+  // Emoji inside
+  ctx.font='11px serif';
+  ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.fillStyle='white';
+  ctx.fillText(s.em||'●',x,y);
+  // Label
+  var lbl=s.n.split(/[\s（(]/)[0].slice(0,5);
+  ctx.font='bold 9px "Noto Sans TC",sans-serif';
+  var tw=ctx.measureText(lbl).width;
+  ctx.fillStyle='rgba(255,255,255,0.88)';
+  ctx.fillRect(x-tw/2-2,y+12,tw+4,12);
+  ctx.fillStyle=col;
+  ctx.textAlign='center'; ctx.textBaseline='top';
+  ctx.fillText(lbl,x,y+13);
+}
+
+function getHit(mx,my){
+  for(var i=SPOTS.length-1;i>=0;i--){
+    var s=SPOTS[i];
+    if(activeDay!=='all'&&s.d!==activeDay) continue;
+    var p=sc(s.lt,s.lg);
+    if((mx-p.x)*(mx-p.x)+(my-p.y)*(my-p.y)<=169) return {s:s,p:p};
+  }
+  return null;
+}
+
+function evXY(e){
+  var r=canvas.getBoundingClientRect();
+  return {x:(e.clientX-r.left)*(CW/r.width), y:(e.clientY-r.top)*(CH/r.height)};
+}
+
+function onHover(e){
+  var pos=evXY(e), hit=getHit(pos.x,pos.y);
+  canvas.style.cursor=hit?'pointer':'default';
+  if(hit) showTT(hit,e); else hideTooltip();
+}
+function onClick(e){
+  var pos=evXY(e), hit=getHit(pos.x,pos.y);
+  if(hit) showTT(hit,e);
+}
+
+function showTT(hit,e){
+  var tt=document.getElementById('mapTooltip'); if(!tt)return;
+  var s=hit.s;
+  tt.innerHTML='<b style="font-size:13px">'+s.em+' '+s.n+'</b>'
+    +'<br><span style="font-size:11px;color:#888">'+s.d.toUpperCase()+'</span>'
+    +'<br><span style="font-size:11px">'+s.s+'</span>';
+  var wrap=canvas.parentElement;
+  var r=canvas.getBoundingClientRect(), wr=wrap.getBoundingClientRect();
+  var sx=(hit.p.x/CW)*r.width, sy=(hit.p.y/CH)*r.height;
+  var left=r.left-wr.left+sx+14, top=r.top-wr.top+sy-40;
+  if(left+190>wr.width) left=left-200;
+  tt.style.left=Math.max(4,left)+'px';
+  tt.style.top=Math.max(4,top)+'px';
+  tt.style.display='block';
+}
+function hideTooltip(){
+  var tt=document.getElementById('mapTooltip'); if(tt)tt.style.display='none';
+}
+
+window.mapFilter=function(day,btn){
+  activeDay=day;
+  document.querySelectorAll('.map-day-btn').forEach(function(b){b.classList.remove('on');});
+  if(btn) btn.classList.add('on');
+  var ne=document.getElementById('map-day-note');
+  if(ne) ne.textContent=NOTES[day]||'';
+  draw();
+};
+window.filterMapDay=window.mapFilter;
+window.filterMap=window.mapFilter;
+
+window.addEventListener('resize', function(){
+  if(canvas && ctx){ _jInited=false; init(); }
+});
+window.initMap=function(){
+  if(!canvas||!document.getElementById('jejuCanvas')){
+    init();
+  } else if(!ctx){
+    init();
+  } else {
+    draw();
+  }
+};
+
+document.addEventListener('DOMContentLoaded',function(){
+  var pg=document.getElementById('pg-mp');
+  if(pg&&pg.classList.contains('on')) init();
+});
+})();
+</script>
+</body>
+</html>
